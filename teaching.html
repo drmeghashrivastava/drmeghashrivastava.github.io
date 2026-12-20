@@ -2,18 +2,19 @@
 title: Teaching
 permalink: /teaching/
 color: saffron
-lede: International relations, international political economy, geopolitics and Indian politics at undergraduate level.
+lede: International relations, international political economy, geopolitics, Indian politics and AI technology policy.
 description: Courses taught by Dr. Megha Shrivastava at RV University, PES University and Manipal Academy of Higher Education.
 ---
 {%- comment -%} TODO: add a teaching philosophy statement and syllabi when available. {%- endcomment -%}
-{%- assign all = "" | split: "" -%}
-{%- for t in site.data.cv.teaching %}{% assign all = all | concat: t.courses %}{% endfor -%}
-{%- assign all = all | uniq -%}
 <section class="split">
-  <h2 class="split__title">Courses taught</h2>
+  <h2 class="split__title">Subjects taught</h2>
   <ul class="split__body course-cloud">
-    {%- for c in all %}<li>{{ c }}</li>{% endfor %}
+    {%- for c in site.data.cv.subjects %}<li>{{ c }}</li>{% endfor %}
   </ul>
+</section>
+
+<section class="split split--heading-only">
+  <h2 class="split__title">Courses by institution</h2>
 </section>
 
 {%- for t in site.data.cv.teaching %}

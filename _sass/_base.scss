@@ -7,11 +7,12 @@ body {
   color: var(--ink);
   font: 400 1.125rem/1.6 var(--sans);
   font-kerning: normal;
+  font-variant-numeric: lining-nums;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
 img { display: block; max-width: 100%; height: auto; }
-h1, h2, h3, h4 { margin: 0; font-family: var(--serif); font-weight: 500; line-height: 1.1; color: var(--navy); }
+h1, h2, h3, h4 { font-variant-numeric: lining-nums; margin: 0; font-family: var(--serif); font-weight: 500; line-height: 1.1; color: var(--navy); }
 p, ul, ol, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }

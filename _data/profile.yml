@@ -27,8 +27,8 @@ email: megha.shrivastava07@gmail.com
 
 profiles:
   - { label: "LinkedIn", url: "https://www.linkedin.com/in/megha-shrivastava-332572181" }
-  - { label: "Google Scholar", url: "" }   # TODO
-  - { label: "ORCID", url: "" }            # TODO
+  - { label: "Google Scholar", url: "https://scholar.google.com/citations?user=mir3Oa0AAAAJ&hl=en" }
+  - { label: "ORCID", url: "https://orcid.org/0000-0003-0301-550X" }
 
 languages: English (professional working), Hindi (professional working), Chinese (beginner)
 

@@ -112,3 +112,6 @@
 .contact__block { border-top: 2px solid var(--navy); padding-top: 1rem; }
 .contact__label { font: 600 .875rem/1.3 var(--ui); color: var(--berry); margin-bottom: .75rem; }
 @media (max-width: 52rem) { .contact__grid { grid-template-columns: 1fr; } }
+.split--heading-only { padding-top: clamp(3.5rem, 6vw, 5rem); }
+.split--heading-only .split__title { grid-column: 1 / -1; font-size: clamp(1.9rem, 3vw, 2.5rem); font-weight: 400; }
+.split--heading-only + .split { padding-top: 1.5rem; }
