@@ -3,9 +3,10 @@
 # ─────────────────────────────────────────────────────────────
 title: Megha Shrivastava
 description: >-
-  Dr. Megha Shrivastava researches the geopolitics of technology: China's ICT
-  and semiconductor policies, US–China technological competition, Taiwan's
-  semiconductor industry and the political economy of AI governance.
+  Dr. Megha Shrivastava is an Assistant Professor of Politics and International
+  Relations at RV University, Bengaluru, researching China's ICT, AI and
+  semiconductor industries, US–China technological competition and global
+  technology governance.
 lang: en
 
 url: "https://meghashrivastava.github.io"
@@ -35,7 +36,7 @@ collections:
 
 defaults:
   - scope: { path: "" }
-    values: { layout: page }
+    values: { layout: page, image: /assets/img/portrait-square.jpg }
   - scope: { path: "", type: projects }
     values: { layout: project }
 

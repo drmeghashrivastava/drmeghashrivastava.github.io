@@ -1,0 +1,5 @@
+- { id: journal, label: "Journal articles" }
+- { id: chapter, label: "Book chapters" }
+- { id: review, label: "Book reviews" }
+- { id: report, label: "Reports and long-form articles" }
+- { id: commentary, label: "Commentary and opinion" }

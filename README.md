@@ -6,7 +6,8 @@ Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served
 
 | To change | Edit |
 |---|---|
-| Name, title, affiliation, introduction, CV, email, profile links | `_data/profile.yml` |
+| Name, title, affiliation, biography, CV, email, profile links | `_data/profile.yml` |
+| Education, appointments, fellowships, awards, teaching, service | `_data/cv.yml` |
 | Research interests | `_data/interests.yml` |
 | Research projects (one file each) | `_projects/*.md` |
 | Publications | `_data/publications.yml` |
@@ -15,9 +16,11 @@ Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served
 
 Any field left empty (`""`) is simply not shown. Each data file has a commented example to copy.
 
-**Portrait:** save as `assets/img/portrait.jpg` (4:5, at least 900 × 1125 px, under 300 KB) and set `portrait: "/assets/img/portrait.jpg"` in `_data/profile.yml`.
+**Portrait:** `assets/img/portrait-square.jpg` (homepage circle, 640 × 640) and `assets/img/portrait.jpg` (About page, 4:5). Replace the files to change the photo.
 
-**CV:** save as `assets/files/cv.pdf` and set `cv: "/assets/files/cv.pdf"`.
+**CV:** replace `assets/files/Megha-Shrivastava-CV.pdf` with the new PDF (same file name). The public copy omits the phone number.
+
+**Colour code:** each research project has a colour (`color:` in its `_projects/` file: cobalt, jade, saffron or berry). Fellowships in `_data/cv.yml` use the same colours to show which project they fed.
 
 **Featured publication on the homepage:** add `featured: true` to its entry.
 

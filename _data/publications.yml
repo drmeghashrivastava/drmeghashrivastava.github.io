@@ -1,21 +1,136 @@
 # ─────────────────────────────────────────────────────────────
-#  Publications. Add verified entries only; newest first is not required
-#  (pages sort by year). Set `featured: true` to show one on the homepage.
+#  Publications. Source: CV supplied Dec 2026. Add new entries anywhere;
+#  pages sort by year (newest first).
 #
-#  type: journal | chapter | policy | working | conference
-#
-#  Example (copy, remove the leading "# " and fill in):
-# - type: journal
-#   year: 2025
-#   title: "Article title"
-#   authors: "Shrivastava, M. and Co-author, A."
-#   venue: "Journal Name"
-#   details: "12(3), 45–67"
-#   doi: "10.xxxx/xxxxx"
-#   pdf: "/assets/files/papers/article.pdf"
-#   url: ""
-#   abstract: >-
-#     Abstract text.
-#   featured: true
+#  type: journal | chapter | review | report | commentary
+#  status: "Forthcoming" for accepted work
+#  featured: true  → shown on the homepage
+#  abstract: optional; adds an expandable abstract
 # ─────────────────────────────────────────────────────────────
-[]
+
+# Journal articles
+- type: journal
+  year: 2026
+  status: Forthcoming
+  title: "China's Development Approach in the Information and Communication Technology Industry: Towards a Polymorphic Developmental State Framework"
+  authors: "Shrivastava, M."
+  venue: "Issues & Studies: A Social Science Quarterly on China, Taiwan and East Asian Affairs"
+  featured: true
+- type: journal
+  year: 2025
+  title: "China's Discourse and Policies Towards the Private Sector Under Xi Jinping: A Continuity or Change?"
+  authors: "Shrivastava, M."
+  venue: "China Report"
+  doi: "10.1177/00094455251367074"
+  featured: true
+- type: journal
+  year: 2025
+  title: "The Semiconductor Conundrum: Understanding US Export Control Measures and their Efficacy"
+  authors: "Shrivastava, M. and Jash, A."
+  venue: "Cogent Social Sciences"
+  details: "11(1), 2528450"
+  doi: "10.1080/23311886.2025.2528450"
+  featured: true
+- type: journal
+  year: 2024
+  title: "The Strategic Challenge of Decoupling from China: The Case of India's ICT Sector"
+  authors: "Shrivastava, M."
+  venue: "India Quarterly"
+  details: "80(3), 380–399"
+  doi: "10.1177/09749284241264045"
+  featured: true
+- type: journal
+  year: 2024
+  title: "Emerging Contours of Geopolitics and State in the Digital Era"
+  authors: "Polcumpally, A.T., Shrivastava, M. and Patel, S.S."
+  venue: "AI & Society"
+  details: "review article"
+  doi: "10.1007/s00146-024-01923-1"
+- type: journal
+  year: 2023
+  title: "Emerging Dynamics between the Chinese State and Big-tech: The Case of Alibaba"
+  authors: "Shrivastava, M."
+  venue: "Strategic Analysis"
+  details: "47(1), 19–29"
+  doi: "10.1080/09700161.2023.2181424"
+
+# Book chapters
+- type: chapter
+  year: 2026
+  status: Forthcoming
+  title: "Revisiting Techno-Nationalism Through a Comparative Study of the Semiconductor Industry in the United States and China"
+  authors: "Shrivastava, M."
+  venue: "The Chip Era and Digital Governance in Asia: The Infrastructural Reordering of Sovereignty"
+  details: "ed. Brett Nelson and Joyce Liu. Routledge"
+  sort_year: 2027
+- type: chapter
+  year: 2025
+  title: "Charting Pathways for India–US Cooperation in AI Compute"
+  authors: "Shrivastava, M."
+  venue: "Shaping US–India AI Cooperation: Insights from the Inaugural US–India AI Fellowship Program"
+  details: "ed. A. Kuehn and A. Nandi, 81–90. Observer Research Foundation America, Washington, DC"
+- type: chapter
+  year: 2022
+  title: "The Tryst between India and Small Island States: The Nautical Dimension in India's Indo-Pacific Policy"
+  authors: "Shrivastava, M."
+  venue: "The Decade of Power Politics"
+  details: "ed. Manasi Sinha and Vishal Rajput. New Delhi: KW Publishers"
+
+# Book reviews
+- type: review
+  year: 2024
+  title: "Review of China's Technology War: Why Beijing Took Down its Tech Giants, by Andrew Collier"
+  authors: "Shrivastava, M."
+  venue: "Strategic Analysis"
+  doi: "10.1080/09700161.2024.2367831"
+- type: review
+  year: 2024
+  title: "Review of When the Chips are Down: A Deep Dive into a Global Crisis, by Pranay Kotasthane and Abhiram Manchi"
+  authors: "Shrivastava, M."
+  venue: "Asian Affairs"
+  details: "55(1)"
+  doi: "10.1080/03068374.2024.2391421"
+
+# Long-form articles and reports
+- { type: report, year: 2021, title: "Strategic Stability between the US and China in the Age of Thinking Machines", authors: "Shrivastava, M.", venue: "ICS Analysis, Institute of Chinese Studies, New Delhi", details: "January 2021" }
+- { type: report, year: 2020, title: "A League Against India in the Himalayan Big Game", authors: "Shrivastava, M.", venue: "Foreign Policy Research Centre Journal", details: "October 2020" }
+- { type: report, year: 2020, title: "The Geopolitics of Pandemic: Implications for the Rise of China", authors: "Shrivastava, M.", venue: "Foreign Policy Research Centre Journal", details: "J-43-2020 (3)" }
+- { type: report, year: 2020, title: "Locating the Space for India in the Post-Pandemic World Order", authors: "Shrivastava, M.", venue: "Journal of Communication, Politics, and Society", details: "June 2020" }
+- { type: report, year: 2020, title: "China's Xinjiang Conundrum: A Security Dimension", authors: "Shrivastava, M.", venue: "Nepal Institute of International Cooperation and Engagement (NIICE)", details: "Special Report 1003" }
+- { type: report, year: 2019, title: "A Critical Study of New Delhi's Benign Neglect of the International Criminal Court", authors: "Shrivastava, M. and Bharti, A.", venue: "Indian Journal of Law and International Affairs", details: "3(2)" }
+- { type: report, year: 2019, title: "Understanding Technological Change and Women's Participation in the Labour Force", authors: "Shrivastava, M.", venue: "Women's Link Journal, Sarojini Naidu Centre for Women Studies, Jamia Millia Islamia", details: "24, December 2019" }
+
+# Commentary and opinion
+- { type: commentary, year: 2026, month: 11, title: "Could the Jensen Huang Scandal Help China's AI Industry?", venue: "The Diplomat", url: "https://thediplomat.com/2026/11/could-the-jensen-huang-scandal-help-chinas-ai-industry/" }
+- { type: commentary, year: 2026, month: 11, title: "US chip controls and East Asia's chip dilemma", venue: "Taipei Times", url: "https://www.taipeitimes.com/News/editorials/archives/2026/11/26/2003868397" }
+- { type: commentary, year: 2026, month: 5, title: "The Manus Fallout Highlights Structural Problems in China's Industrial Policy Ecosystem", venue: "The Diplomat", url: "https://thediplomat.com/2026/05/the-manus-fallout-highlights-structural-problems-in-chinas-industrial-policy-ecosystem/" }
+- { type: commentary, year: 2026, month: 2, title: "Nvidia's H200 Chips Re-enter China, But Beijing Isn't Giving up on Huawei", venue: "The Diplomat", url: "https://thediplomat.com/2026/02/nvidias-h200-chips-re-enter-china-but-beijing-isnt-giving-up-on-huawei/" }
+- { type: commentary, year: 2026, title: "The US Retreats from the Global AI Governance Table", venue: "Indian Aerospace and Defence News", url: "https://iadnews.in/the-us-retreats-from-the-global-ai-governance-table/" }
+- { type: commentary, title: "New U.S. Export Controls on Compute May Not Achieve Desired Result", venue: "Stratechos", url: "https://www.stratechos.com/articles/new-us-export-controls-on-compute-may-not-achieve-desired-result" }
+- { type: commentary, title: "India Fights for Global AI Governance, but Are We Getting It Right?", venue: "The Geopolitical Navigator", url: "https://geopoliticalnavigator.com/india-fights-for-global-ai-governance-but-are-we-getting-it-right/" }
+- { type: commentary, year: 2025, title: "The US Needs Compute. Can India Deliver?", venue: "Observer Research Foundation", url: "https://www.orfonline.org/expert-speak/the-us-needs-compute-can-india-deliver" }
+- { type: commentary, year: 2025, month: 6, title: "Taiwan Adds New Export Controls on China's Chip Industry", venue: "The Diplomat", url: "https://thediplomat.com/2025/06/taiwan-adds-new-export-controls-on-chinas-chip-industry/" }
+- { type: commentary, year: 2025, month: 5, title: "Is China Building the Future of AI Governance Through Open-Source Modeling?", venue: "The Diplomat", url: "https://thediplomat.com/2025/05/is-china-building-the-future-of-ai-governance-through-open-source-modeling/" }
+- { type: commentary, year: 2025, title: "Trump's Gulf AI Gambit to Reshape the Middle East Tech Landscape", venue: "The Interpreter, Lowy Institute", url: "https://www.lowyinstitute.org/the-interpreter/trump-s-gulf-ai-gambit-reshape-middle-east-tech-landscape" }
+- { type: commentary, year: 2025, title: "DeepSeek: Unveiling China's AI Strategy in Action", venue: "STSFor", url: "https://stsfor.manipal.edu/deepseek-unveiling-chinas-ai-strategy-in-action/" }
+- { type: commentary, year: 2025, title: "Paris AI Action Summit: A Missed Opportunity?", venue: "Observer Research Foundation", url: "https://www.orfonline.org/expert-speak/paris-ai-action-summit-a-missed-opportunity" }
+- { type: commentary, year: 2024, month: 8, title: "China Powers the Future of Global AI Innovation", venue: "East Asia Forum", url: "https://eastasiaforum.org/2024/08/27/china-powers-the-future-of-global-ai-innovation/" }
+- { type: commentary, year: 2024, month: 7, title: "Global Technology Decoupling and Taiwan's Conundrum", venue: "Global Taiwan Brief, 9(13)", url: "https://globaltaiwan.org/2024/07/global-technology-decoupling-and-taiwans-conundrum/" }
+- { type: commentary, year: 2024, title: "China Strengthens State Direction in Latest Semiconductor-Industry Push", venue: "The Strategist, Australian Strategic Policy Institute", url: "https://www.aspistrategist.org.au/china-strengthens-state-direction-in-latest-semiconductor-industry-push/" }
+- { type: commentary, year: 2024, month: 7, title: "How is Huawei Growing, Despite Heavy US Sanctions?", venue: "The Diplomat", url: "https://thediplomat.com/2024/07/how-is-huawei-growing-despite-heavy-us-sanctions/" }
+- { type: commentary, year: 2024, title: "The Generative AI Rush and China's Fear of Missing Out", venue: "The Geopolitics", url: "https://thegeopolitics.com/the-generative-ai-rush-and-chinas-fear-of-missing-out/" }
+- { type: commentary, year: 2024, title: "Will Taiwan's Silicon Shield Save it from China?", venue: "Deccan Herald", url: "https://www.deccanherald.com/opinion/will-taiwan-s-silicon-shield-save-it-from-china-3057841" }
+- { type: commentary, year: 2024, month: 3, title: "Chinese AI Companies a Perfect Match for Domestic Chipmakers", venue: "East Asia Forum", url: "https://eastasiaforum.org/2024/03/27/chinese-ai-companies-a-perfect-match-for-domestic-chipmakers/" }
+- { type: commentary, year: 2024, month: 3, title: "What Two Sessions Mean for China's Private Sector", venue: "Modern Diplomacy", url: "https://moderndiplomacy.eu/2024/03/18/what-two-sessions-mean-for-chinas-private-sector/" }
+- { type: commentary, year: 2024, month: 2, title: "The China–US Tech War Comes to the Cloud", venue: "The Diplomat", url: "https://thediplomat.com/2024/02/the-china-us-tech-war-comes-to-the-cloud/" }
+- { type: commentary, year: 2023, month: 10, title: "Deciphering the Changing Contours of the China–US Chip War", venue: "The Diplomat", url: "https://thediplomat.com/2023/10/deciphering-the-changing-contours-of-the-china-us-chip-war/" }
+- { type: commentary, year: 2023, title: "How Huawei Defeated US Semiconductor Sanctions", venue: "The National Interest", url: "https://nationalinterest.org/blog/techland/how-huawei-defeated-us-semiconductor-sanctions-206833" }
+- { type: commentary, year: 2023, month: 9, title: "What Does Huawei's Homemade Chip Really Mean for China's Semiconductor Industry?", venue: "The Diplomat", url: "https://thediplomat.com/2023/09/what-does-huaweis-homemade-chip-really-mean-for-chinas-semiconductor-industry/" }
+- { type: commentary, year: 2023, month: 5, title: "Decoding China's Escalation of the Chip War", venue: "The Diplomat", url: "https://thediplomat.com/2023/05/decoding-chinas-escalation-of-the-chip-war/" }
+- { type: commentary, year: 2023, month: 2, title: "What the China Balloon Saga Means for India", authors: "Poornima B. and Shrivastava, M.", venue: "The Diplomat", url: "https://thediplomat.com/2023/02/what-the-china-spy-balloon-saga-means-for-india/" }
+- { type: commentary, year: 2023, month: 1, title: "US Export Control Measures and China's Semiconductor Industry", venue: "E-International Relations", url: "https://www.e-ir.info/2023/01/30/opinion-us-export-controls-and-chinas-semiconductor-industry/" }
+- { type: commentary, year: 2023, month: 1, title: "The Continuing Saga of China's Ant Group", venue: "The Diplomat", url: "https://thediplomat.com/2023/01/the-continuing-saga-of-chinas-ant-group/" }
+- { type: commentary, year: 2022, month: 10, title: "New Rules in the Old Game: Is it the End of China's Chip Industry?", venue: "IndraStra Global", url: "https://www.indrastra.com/2022/10/new-rules-in-old-game-is-it-end-of.html" }
+- { type: commentary, title: "Huawei Finds Itself in Peril in the Russo-Ukrainian War", venue: "Science, Technology and Security Forum", url: "http://stsfor.org/content/huawei-finds-itself-peril-russo-ukrainian-conflict" }
+- { type: commentary, year: 2021, month: 1, title: "A Critical Outlook on PLA's AI Development Philosophy", venue: "Institute of Chinese Studies", url: "https://icsin.org/blogs/2021/01/07/a-critical-outlook-on-plas-ai-development-philosophy/" }
+- { type: commentary, year: 2020, month: 6, title: "Indo-Pacific in the Post-Pandemic World: Opportunities and Challenges", venue: "The Diplomatist, 8(4)", url: "https://diplomatist.com/2020/06/09/indo-pacific-in-the-post-pandemic-world-opportunities-and-challenges/" }

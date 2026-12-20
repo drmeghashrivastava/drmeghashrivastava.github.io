@@ -1,14 +1,26 @@
 # ─────────────────────────────────────────────────────────────
-#  Fellowships, talks, conferences, policy engagements, media.
-#  Add verified entries only.
-#
-#  type: fellowship | talk | conference | policy | workshop | media
-#
-# - type: talk
-#   date: 2026-11-14
-#   title: "Talk title"
-#   event: "Seminar or conference name"
-#   place: "Institution, City"
-#   url: ""
+#  Talks, conferences, policy engagements, media. Source: CV, Dec 2026.
+#  date: YYYY-MM-DD or YYYY-MM (used for sorting; leave "" if unknown)
+#  when: how the date is displayed
+#  type: lecture | conference | policy | panel | media | workshop | seminar
 # ─────────────────────────────────────────────────────────────
-[]
+- { date: "2026-10-08", when: "8 October 2026", type: media, title: "Speaker on India's China+1 strategy", event: "The Chain Maker, TaiwanPlus (television)" }
+- { date: "2026-09", when: "September 2026", type: conference, title: "Beyond Techno-nationalism: A Comparative Analysis of the Semiconductor Industry in the US and China", event: "Paper presentation", place: "Kyung Hee University, Suwon, South Korea" }
+- { date: "2026-08", when: "August 2026", type: lecture, title: "Taiwan's Semiconductor Conundrum: Understanding the Prospects of Diversification in Southbound Countries", event: "Seminar lecture", place: "National Yang Ming Chiao Tung University, Hsinchu, Taiwan" }
+- { date: "2026-06", when: "June 2026", type: lecture, title: "American and Chinese AI Development Approaches: A Global South Perspective", event: "Lecture, Fudan Development Institute", place: "Fudan University, Shanghai" }
+- { date: "2026-05", when: "May 2026", type: seminar, title: "The Manus Fallout and Beyond: Understanding the Chinese State's Evolving Regulatory Approaches towards Technology Enterprises", event: "Online seminar, speaker" }
+- { date: "2026-04-15", when: "April 2026", type: seminar, title: "AI Sovereignty: Disentangling Rhetoric from Reality", event: "Online seminar, speaker", place: "National Yang Ming Chiao Tung University, Hsinchu, Taiwan" }
+- { date: "2026-04", when: "April 2026", type: panel, title: "Shifting Geopolitics and India's Strategic Economic Choices", event: "Panel chair, Economic Policy Roundtable 3.0", place: "PES University, Bengaluru" }
+- { date: "2026-03-15", when: "March 2026", type: panel, title: "War in the Gulf, Disruptions Across the Globe", event: "Panel chair", place: "PES University, Bengaluru" }
+- { date: "2026-03", when: "March 2026", type: conference, title: "Discussant", event: "Network for Advanced Study of China Academic Conference 2026", place: "Bengaluru" }
+- { date: "2026-02", when: "February 2026", type: panel, title: "India and the Neighbourhood: Partner, Leader or Dominant Power?", event: "Roundtable speaker", place: "Chanakya University, Bengaluru" }
+- { date: "2025-09", when: "September 2025", type: workshop, title: "Women in Political Economy", event: "Summer workshop, participant", place: "Max Planck Institute for the Study of Societies, Cologne, Germany" }
+- { date: "2025", when: "2024–2025", type: policy, title: "Policy recommendations on US–India AI cooperation", event: "Delegation, ORF America US–India AI Fellowship", place: "US Department of State, Washington, DC" }
+- { date: "2025-01", when: "2024–2025", type: policy, title: "Delegate, special sessions", event: "Raisina Dialogue, Middle East and Delhi chapters", place: "Abu Dhabi and New Delhi" }
+- { date: "2025-04", when: "April 2025", type: conference, title: "China as a New Developmental State: Examining the ‘Multi-actor Model' in the ICT Industry", event: "NASC Academic Conference 2025, Takshashila Institution (Best Paper Award)", place: "Bengaluru" }
+- { date: "2024-11-21", when: "21–23 November 2024", type: conference, title: "Analysing the State of China's Semiconductor Industry: A Comparison of Pre and Post US Export Control Measures", event: "17th All India Conference of China Studies, Institute of Chinese Studies", place: "Manipal Academy of Higher Education, Manipal" }
+- { date: "2024-07-18", when: "18 July 2024", type: conference, title: "Global Chip Supply Chain Crisis and Dilemmas for Taiwan: Implications and Opportunities", event: "Young Scholars Conference, Centre of East Asian Studies, School of International Studies", place: "Jawaharlal Nehru University, New Delhi" }
+- { date: "2024-04-22", when: "22–23 April 2024", type: conference, title: "Assessing China's Competitiveness in the Global Semiconductor Value Chain: Scarcity, Insecurity, and External Challenges", event: "International conference, Mahatma Gandhi University with the Sichuan Academy of Social Sciences" }
+- { date: "2024-04-05", when: "5–6 April 2024", type: conference, title: "Global Supply Chains, Export Controls, and Geopolitics: East Asia's Semiconductor Industry in the Post-pandemic World", event: "2nd All India Conference of East Asian Studies, Institute of Chinese Studies and Christ University", place: "Bengaluru" }
+- { date: "2023-11-17", when: "17 November 2023", type: conference, title: "Examining the Political Economy of China's Private Sector Development during the Xi Jinping Era: Theoretical Discourse and Challenges", event: "16th All India Conference of China Studies, Institute of Chinese Studies and University of Hyderabad" }
+- { date: "", when: "", type: conference, title: "Chips and Challenges: How Crisis Can Reshape China's Rise in the Semiconductor Industry", event: "Young Scholar Conference on the Rise of China", place: "National Institute of Advanced Studies, Bengaluru" }

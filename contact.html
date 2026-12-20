@@ -1,0 +1,28 @@
+---
+title: Contact
+permalink: /contact/
+color: navy
+lede: For research collaboration, speaking invitations, media requests and student enquiries.
+description: Contact details and academic profiles of Dr. Megha Shrivastava.
+---
+{%- assign p = site.data.profile -%}
+{%- assign links = p.profiles | where_exp: "x", "x.url != ''" -%}
+<section class="contact">
+  <a class="contact__email" href="mailto:{{ p.email }}">{{ p.email }}</a>
+  <div class="contact__grid">
+    <div class="contact__block">
+      <h2 class="contact__label">Institution</h2>
+      <p>{{ p.designation }}<br>{{ p.unit }}<br>{{ p.affiliation }}</p>
+    </div>
+    <div class="contact__block">
+      <h2 class="contact__label">Profiles</h2>
+      <ul class="plain-list">
+        {%- for l in links %}<li><a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a></li>{% endfor %}
+      </ul>
+    </div>
+    <div class="contact__block">
+      <h2 class="contact__label">Curriculum vitae</h2>
+      <p><a class="button button--saffron" href="{{ p.cv | relative_url }}" download>Download CV <span class="button__meta">PDF</span></a></p>
+    </div>
+  </div>
+</section>

@@ -29,3 +29,20 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 })();
+
+// Filters on the Publications and Engagement pages.
+(function () {
+  document.querySelectorAll('[data-filter-root]').forEach(function (root) {
+    var buttons = root.querySelectorAll('[data-filter]');
+    var groups = root.querySelectorAll('[data-group]');
+    var items = root.querySelectorAll('[data-type].timeline__item');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var f = btn.getAttribute('data-filter');
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+        groups.forEach(function (g) { g.hidden = f !== 'all' && g.getAttribute('data-group') !== f; });
+        items.forEach(function (i) { i.hidden = f !== 'all' && i.getAttribute('data-type') !== f; });
+      });
+    });
+  });
+})();

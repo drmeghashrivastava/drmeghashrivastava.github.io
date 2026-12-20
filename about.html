@@ -1,0 +1,82 @@
+---
+title: About
+permalink: /about/
+color: navy
+lede: Assistant Professor, Politics & International Relations, School of Liberal Arts and Sciences, RV University, Bengaluru
+description: Biography, education, academic appointments, fellowships and awards of Dr. Megha Shrivastava.
+---
+{%- assign p = site.data.profile -%}
+{%- assign cv = site.data.cv -%}
+<section class="split split--bio">
+  <figure class="split__aside bio-portrait">
+    <img src="{{ p.portrait_small | relative_url }}" alt="{{ p.portrait_alt }}" width="480" height="600" loading="lazy">
+    <a class="button button--saffron" href="{{ p.cv | relative_url }}" download>Download CV <span class="button__meta">PDF</span></a>
+  </figure>
+  <div class="split__body prose">
+    {%- for para in p.bio %}<p{% if forloop.first %} class="prose__lead"{% endif %}>{{ para }}</p>{% endfor %}
+  </div>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Education</h2>
+  <ol class="split__body entries">
+    {%- for e in cv.education %}
+    <li class="entry"><p class="entry__when">{{ e.years }}</p><div><p class="entry__what">{{ e.degree }}</p><p class="entry__where">{{ e.place }}</p>{% if e.note %}<p class="entry__note">{{ e.note }}</p>{% endif %}</div></li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Academic appointments</h2>
+  <ol class="split__body entries">
+    {%- for a in cv.appointments %}
+    <li class="entry"><p class="entry__when">{{ a.years }}</p><div><p class="entry__what">{{ a.role }}</p><p class="entry__where">{{ a.place }}</p><p class="entry__note">{{ a.from }}</p></div></li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Fellowships and research positions</h2>
+  <ol class="split__body entries">
+    {%- for f in cv.fellowships %}
+    <li class="entry entry--coded c-{{ f.color }}"><p class="entry__when">{{ f.when }}</p><div><p class="entry__what">{{ f.role }}</p><p class="entry__where">{{ f.place }}</p><p class="entry__note">{{ f.detail }}</p></div></li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Earlier research experience</h2>
+  <ol class="split__body entries">
+    {%- for i in cv.internships %}
+    <li class="entry"><p class="entry__when">{{ i.when }}</p><div><p class="entry__what">{{ i.role }}</p><p class="entry__where">{{ i.place }}</p><p class="entry__note">{{ i.detail }}</p></div></li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Awards and honours</h2>
+  <ol class="split__body entries">
+    {%- for a in cv.awards %}
+    <li class="entry"><p class="entry__when">{{ a.year }}</p><div><p class="entry__what">{{ a.title }}</p><p class="entry__where">{{ a.by }}</p></div></li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Service and memberships</h2>
+  <ul class="split__body plain-list">
+    {%- for s in cv.service %}<li>{{ s }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Research training</h2>
+  <ul class="split__body plain-list">
+    {%- for s in cv.training %}<li>{{ s }}</li>{% endfor %}
+  </ul>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Languages</h2>
+  <p class="split__body">{{ p.languages }}</p>
+</section>

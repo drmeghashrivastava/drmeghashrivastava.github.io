@@ -1,0 +1,54 @@
+---
+title: Research
+permalink: /research/
+color: jade
+lede: International political economy, global technology policy, US–China relations, the geopolitics of emerging technologies, and state–business relations in China.
+description: Research interests and current projects of Dr. Megha Shrivastava on the geopolitics of technology, China's ICT and semiconductor policies and AI governance.
+---
+{%- assign projects = site.projects | sort: "order" -%}
+<section class="split">
+  <h2 class="split__title">Overview</h2>
+  <div class="split__body prose">
+    <p class="prose__lead">My research examines how states compete over, regulate and govern the technologies on which economic and strategic power now depends.</p>
+    <p>Doctoral research at Manipal Academy of Higher Education examined the political economy of China's Information and Communication Technology industry, with a particular interest in China's telecommunications, artificial intelligence and semiconductor industries and the strategies and evolution of its major technology enterprises. Collaborations with researchers across institutions have extended this to the technological trajectories of China and Taiwan, and a further strand of work explores AI development in developing countries.</p>
+  </div>
+</section>
+
+<section class="band band--navy research-map" aria-labelledby="interests-heading">
+  <div class="band__inner">
+    <header class="research-map__head">
+      <h2 class="display" id="interests-heading">Research interests</h2>
+      <p class="research-map__note">Each coloured thread is a current project; a mark shows where it takes up a field.</p>
+    </header>
+    {% include research-map.html %}
+  </div>
+</section>
+
+<section class="split split--wide">
+  <h2 class="split__title">Current projects</h2>
+  <div class="split__body projects-list">
+    {%- for pr in projects %}
+    <article class="project-row project-row--{{ pr.color }}">
+      <a class="project-row__tab" href="{{ pr.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        <span class="project-row__short">{{ pr.short_title }}</span>
+        <span class="project-row__status">{{ pr.status }}</span>
+      </a>
+      <div class="project-row__body">
+        <h3 class="project-row__title"><a href="{{ pr.url | relative_url }}">{{ pr.title }}</a></h3>
+        <p class="project-row__question">{{ pr.question }}</p>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="split">
+  <h2 class="split__title">Approach and methods</h2>
+  <ul class="split__body plain-list">
+    <li>Comparative political economy of state–market relations in technology sectors</li>
+    <li>Research design and mixed-methods integration</li>
+    <li>Document and policy analysis, including Chinese-language sources</li>
+    <li>Data-driven policy analysis and visualisation</li>
+    <li>Political, security and economic trend analysis</li>
+  </ul>
+</section>

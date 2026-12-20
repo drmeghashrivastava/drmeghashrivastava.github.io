@@ -10,7 +10,7 @@
       <tr>
         <th scope="col" class="map__corner"><span class="visually-hidden">Research interest</span></th>
         {%- for pr in projects %}
-        <th scope="col" class="map__project" data-col="{{ forloop.index }}">
+        <th scope="col" class="map__project map--{{ pr.color }}" data-col="{{ forloop.index }}">
           <a href="{{ pr.url | relative_url }}">{{ pr.short_title }}</a>
         </th>
         {%- endfor %}
@@ -25,9 +25,9 @@
         </th>
         {%- for pr in projects %}
         {%- if pr.themes contains it.id %}
-        <td class="map__cell is-linked" data-col="{{ forloop.index }}"><span class="map__mark" aria-hidden="true"></span><span class="map__label">{{ pr.short_title }}</span></td>
+        <td class="map__cell is-linked map--{{ pr.color }}" data-col="{{ forloop.index }}"><span class="map__mark" aria-hidden="true"></span><span class="map__label">{{ pr.short_title }}</span></td>
         {%- else %}
-        <td class="map__cell" data-col="{{ forloop.index }}"><span class="map__dot" aria-hidden="true"></span><span class="visually-hidden">Not addressed</span></td>
+        <td class="map__cell map--{{ pr.color }}" data-col="{{ forloop.index }}"><span class="map__dot" aria-hidden="true"></span><span class="visually-hidden">Not addressed</span></td>
         {%- endif %}
         {%- endfor %}
       </tr>

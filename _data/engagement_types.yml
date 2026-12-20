@@ -1,0 +1,7 @@
+- { id: lecture, label: "Invited lectures", one: "Invited lecture" }
+- { id: seminar, label: "Seminars", one: "Seminar" }
+- { id: conference, label: "Conference papers", one: "Conference" }
+- { id: panel, label: "Panels and roundtables", one: "Panel" }
+- { id: policy, label: "Policy engagement", one: "Policy" }
+- { id: media, label: "Media", one: "Media" }
+- { id: workshop, label: "Workshops", one: "Workshop" }

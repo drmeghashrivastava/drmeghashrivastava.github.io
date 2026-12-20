@@ -1,0 +1,10 @@
+{%- assign e = include.e -%}
+{%- assign et = site.data.engagement_types | where: "id", e.type | first -%}
+<li class="timeline__item timeline__item--{{ e.type }}" data-type="{{ e.type }}">
+  <p class="timeline__date">{% if e.when != "" %}{{ e.when }}{% else %}Undated{% endif %}</p>
+  <p class="timeline__type">{{ et.one }}</p>
+  <div class="timeline__body">
+    <p class="timeline__title">{% if e.url and e.url != "" %}<a href="{{ e.url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</p>
+    <p class="timeline__where">{{ e.event }}{% if e.place %}, {{ e.place }}{% endif %}</p>
+  </div>
+</li>

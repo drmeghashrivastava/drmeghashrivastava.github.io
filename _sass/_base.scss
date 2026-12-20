@@ -44,6 +44,14 @@ main:focus { outline: none; }
   transition: background-color .2s;
 }
 .button:hover { background: var(--navy-2); color: var(--ivory); }
+.button--saffron { background: var(--saffron); color: var(--ink); font-weight: 600; }
+.button--saffron:hover { background: var(--saffron-lt); color: var(--ink); }
+.button--saffron .button__meta { color: rgba(30, 33, 40, .7); }
+.button--berry { background: var(--berry); color: var(--white); font-weight: 600; padding: 1rem 1.5rem; }
+.button--berry:hover { background: #9A2F53; color: var(--white); }
+.button--outline { background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: calc(1rem - 1px) 1.5rem; }
+.button--outline:hover { background: var(--ink); color: var(--ivory); }
+.text-link--ink { color: var(--ink); text-decoration-color: var(--ink); }
 .button__meta { font-size: .75rem; color: var(--gold-soft); letter-spacing: .02em; }
 
 // Local-review placeholders (never rendered on the published site)

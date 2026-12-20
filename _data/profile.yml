@@ -1,45 +1,80 @@
 # ─────────────────────────────────────────────────────────────
 #  Profile. Leave a field empty ("") and it is simply not shown.
-#  Fill in only verified information.
 # ─────────────────────────────────────────────────────────────
 name: Megha Shrivastava
 honorific: Dr.
 
-# TODO: verified job title, e.g. "Assistant Professor"
-designation: ""
-# TODO: verified institution and department
-affiliation: ""
+designation: Assistant Professor
+unit: Politics & International Relations, School of Liberal Arts and Sciences
+affiliation: RV University, Bengaluru, India
 affiliation_url: ""
 
-# Fields shown in the navy panel beside the name.
 fields:
-  - International relations
-  - Geopolitics of technology
-  - Technology policy
+  - International political economy
+  - Global technology policy
+  - US–China relations
 
-# First-person introduction on the homepage. TODO: review wording.
 lead: >-
   I study the geopolitics of technology: how states compete over, regulate
   and govern the technologies on which economic and strategic power now depends.
-intro: >-
-  My research centres on China's ICT and semiconductor policies, US–China
-  technological competition and Taiwan's semiconductor industry, and on the
-  political economy of artificial intelligence and its governance.
 
-# TODO: add a portrait at assets/img/portrait.jpg (at least 900 × 1125 px, 4:5)
-portrait: ""
+portrait: /assets/img/portrait.jpg
+portrait_small: /assets/img/portrait-480.jpg
 portrait_alt: "Portrait of Dr. Megha Shrivastava"
 
-# TODO: add the CV at assets/files/cv.pdf and set this to "/assets/files/cv.pdf"
-cv: ""
+cv: /assets/files/Megha-Shrivastava-CV.pdf
+email: megha.shrivastava07@gmail.com
 
-# TODO: verified institutional email
-email: ""
-
-# Academic profiles. Empty entries are hidden.
 profiles:
-  - { label: "Google Scholar", url: "" }
-  - { label: "ORCID", url: "" }
-  - { label: "SSRN", url: "" }
-  - { label: "ResearchGate", url: "" }
-  - { label: "LinkedIn", url: "" }
+  - { label: "LinkedIn", url: "https://www.linkedin.com/in/megha-shrivastava-332572181" }
+  - { label: "Google Scholar", url: "" }   # TODO
+  - { label: "ORCID", url: "" }            # TODO
+
+languages: English (professional working), Hindi (professional working), Chinese (beginner)
+
+# Biography, as supplied by Dr. Shrivastava. One item per paragraph.
+bio:
+  - >-
+    I am currently an Assistant Professor with the Politics & International
+    Relations program at the School of Liberal Arts and Sciences, RV University,
+    Bengaluru, India. My research interests span international political economy,
+    global technology policy, US–China relations, the geopolitics of emerging
+    technologies, and state–business relations in China.
+  - >-
+    I earned my Doctor of Philosophy (PhD) in Geopolitics and International
+    Relations from the Department of Geopolitics and International Relations,
+    Manipal Institute of Social Sciences, Humanities and Arts, Manipal Academy of
+    Higher Education, Manipal, India (an Institution of Eminence). My doctoral
+    research, supervised by Dr Amrita Jash and Dr Anand V, examined the political
+    economy of China's Information and Communication Technology (ICT) industry.
+    I have a particular interest in China's telecommunications, artificial
+    intelligence and semiconductor industries, as well as the strategies and
+    evolution of its major technology enterprises.
+  - >-
+    My research has also examined the technological trajectories of China and
+    Taiwan through collaborations with researchers across different institutions.
+    Most recently, I completed a visiting fellowship at the Fudan Development
+    Institute (FDDI), Fudan University, Shanghai, as an FDDI Fellow. Previously,
+    I served as a Ministry of Foreign Affairs (MoFA) Taiwan Fellow from January to
+    December 2025, hosted by the Institute for National Defence and Security
+    Research (INDSR), Taipei, Taiwan.
+  - >-
+    Another strand of my research explores AI development in developing
+    countries. In this capacity, I served as a US–India AI Fellow with the
+    Observer Research Foundation (ORF) America, Washington, DC, during 2024–2025.
+    My research examined bilateral India–US cooperation in developing AI compute
+    capacity, and I had the opportunity to deliver an address at the US
+    Department of State in Washington, DC. During the same period, I also worked
+    remotely with the Bengaluru-based Takshashila Institution as a Network for
+    Advanced Study of China (NASC) Fellow.
+  - >-
+    I currently serve as an Affiliate Research Fellow at the Centre for
+    Cross-Cultural Studies, National Yang Ming Chiao Tung University, Hsinchu,
+    Taiwan. I am also a member of the Transit Asia Research Network.
+
+# Short facts shown beside the biography on the homepage.
+glance:
+  - { label: "Currently", text: "Assistant Professor, RV University, Bengaluru" }
+  - { label: "PhD", text: "Geopolitics and International Relations, Manipal Academy of Higher Education, 2025" }
+  - { label: "Affiliation", text: "Affiliate Research Fellow, National Yang Ming Chiao Tung University, Hsinchu" }
+  - { label: "Network", text: "Member, Transit Asia Research Network" }

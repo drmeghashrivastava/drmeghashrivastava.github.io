@@ -1,0 +1,36 @@
+---
+title: Teaching
+permalink: /teaching/
+color: saffron
+lede: International relations, international political economy, geopolitics and Indian politics at undergraduate level.
+description: Courses taught by Dr. Megha Shrivastava at RV University, PES University and Manipal Academy of Higher Education.
+---
+{%- comment -%} TODO: add a teaching philosophy statement and syllabi when available. {%- endcomment -%}
+{%- assign all = "" | split: "" -%}
+{%- for t in site.data.cv.teaching %}{% assign all = all | concat: t.courses %}{% endfor -%}
+{%- assign all = all | uniq -%}
+<section class="split">
+  <h2 class="split__title">Courses taught</h2>
+  <ul class="split__body course-cloud">
+    {%- for c in all %}<li>{{ c }}</li>{% endfor %}
+  </ul>
+</section>
+
+{%- for t in site.data.cv.teaching %}
+<section class="split">
+  <div class="split__title">
+    <h2>{{ t.place }}</h2>
+    <p class="split__sub">{{ t.role }}, {{ t.when }}</p>
+  </div>
+  <div class="split__body">
+    <ol class="course-list">
+      {%- for c in t.courses %}<li>{{ c }}</li>{% endfor %}
+    </ol>
+    {%- if t.notes.size > 0 %}
+    <ul class="plain-list plain-list--small">
+      {%- for n in t.notes %}<li>{{ n }}</li>{% endfor %}
+    </ul>
+    {%- endif %}
+  </div>
+</section>
+{%- endfor %}

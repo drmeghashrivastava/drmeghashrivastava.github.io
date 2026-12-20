@@ -21,6 +21,23 @@
   --gold-soft: #D8C29F;
   --white: #FFFFFF;
 
+  // Project colour code: each research project owns one colour, used for
+  // its thread in the research map, its row, its fellowships and its page.
+  --cobalt: #2D52D0;      // AI in the US and China
+  --jade: #0F7C70;        // Chips and US-Taiwan relations
+  --saffron: #E7A43A;     // AI compute and data centres
+  --berry: #B33A63;       // Huawei in Europe
+  // Lighter versions for use on navy
+  --cobalt-lt: #8FA6FF;
+  --jade-lt: #4FC7B5;
+  --saffron-lt: #F2BE62;
+  --berry-lt: #F08AAE;
+  // Tints for backgrounds
+  --cobalt-tint: #E8EDFC;
+  --jade-tint: #E0F1EE;
+  --saffron-tint: #FCF0DA;
+  --berry-tint: #F8E3EA;
+
   // Type
   --serif: "Cormorant Garamond", "EB Garamond", Garamond, "Times New Roman", serif;
   --sans: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
@@ -32,3 +49,10 @@
   --header-h: 4.5rem;
   --ease: cubic-bezier(.2, .7, .1, 1);
 }
+
+// Colour-code helpers: set --c (strong) and --t (tint) on any element
+.c-cobalt { --c: var(--cobalt); --t: var(--cobalt-tint); --on: var(--ivory); }
+.c-jade { --c: var(--jade); --t: var(--jade-tint); --on: var(--ivory); }
+.c-saffron { --c: var(--saffron); --t: var(--saffron-tint); --on: var(--ink); }
+.c-berry { --c: var(--berry); --t: var(--berry-tint); --on: var(--ivory); }
+.c-navy { --c: var(--navy); --t: var(--parchment); --on: var(--ivory); }

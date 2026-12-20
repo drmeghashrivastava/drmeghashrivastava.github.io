@@ -1,0 +1,45 @@
+---
+title: Publications
+permalink: /publications/
+color: cobalt
+lede: Journal articles, book chapters, book reviews, reports and commentary.
+description: Publications of Dr. Megha Shrivastava on China's technology industries, semiconductors, export controls and AI governance.
+---
+{%- assign pubs = site.data.publications -%}
+<div class="pubs" data-filter-root>
+  <div class="filter-bar" role="group" aria-label="Show publications by type">
+    <button type="button" class="filter-bar__btn" aria-pressed="true" data-filter="all">All <span>{{ pubs.size }}</span></button>
+    {%- for t in site.data.pub_types %}
+    {%- assign n = pubs | where: "type", t.id -%}
+    {%- if n.size > 0 %}
+    <button type="button" class="filter-bar__btn" aria-pressed="false" data-filter="{{ t.id }}">{{ t.label }} <span>{{ n.size }}</span></button>
+    {%- endif %}
+    {%- endfor %}
+  </div>
+
+  {%- for t in site.data.pub_types %}
+  {%- assign group = pubs | where: "type", t.id -%}
+  {%- if group.size > 0 %}
+  <section class="split pubs__group" id="{{ t.id }}" data-group="{{ t.id }}">
+    <h2 class="split__title">{{ t.label }}</h2>
+    <div class="split__body">
+      {%- if t.id == "commentary" %}
+      <ol class="commentary">
+        {%- for c in group %}
+        <li class="commentary__item">
+          <span class="commentary__year">{% if c.year %}{{ c.year }}{% endif %}</span>
+          <a class="commentary__title" href="{{ c.url }}">{{ c.title }}</a>
+          <span class="commentary__venue">{{ c.venue }}{% if c.authors %} (with Poornima B.){% endif %}</span>
+        </li>
+        {%- endfor %}
+      </ol>
+      {%- else %}
+      <ol class="citations">
+        {%- for pub in group %}{% include citation.html pub=pub %}{% endfor %}
+      </ol>
+      {%- endif %}
+    </div>
+  </section>
+  {%- endif %}
+  {%- endfor %}
+</div>

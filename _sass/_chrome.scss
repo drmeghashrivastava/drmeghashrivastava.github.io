@@ -12,16 +12,15 @@
   height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 2rem;
 }
 .wordmark {
-  font: 500 1.5rem/1 var(--serif); color: var(--navy); text-decoration: none; letter-spacing: .005em;
+  font: 600 1.6rem/1 var(--serif); color: var(--ink); text-decoration: none; letter-spacing: .005em;
   transition: opacity .35s, transform .35s var(--ease);
 }
-// On the homepage the giant nameplate does this job until it scrolls away.
-.is-home .site-header:not(.is-past-hero) .wordmark { opacity: 0; transform: translateY(.4rem); visibility: hidden; }
+
 
 .site-nav ul { display: flex; gap: clamp(1rem, 2vw, 2rem); }
 .site-nav a {
   position: relative; display: block; padding: .5rem 0;
-  font: 450 .875rem/1 var(--ui); color: var(--ink); text-decoration: none; letter-spacing: .005em;
+  font: 400 1rem/1 var(--sans); color: #3A3F4A; text-decoration: none; letter-spacing: .005em;
 }
 .site-nav a::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;

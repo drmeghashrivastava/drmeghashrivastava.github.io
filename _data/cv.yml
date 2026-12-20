@@ -1,0 +1,85 @@
+# Career data for the About and Teaching pages. Source: CV supplied Dec 2026.
+education:
+  - { years: "2021–2025", degree: "PhD in Geopolitics and International Relations", place: "Manipal Academy of Higher Education (Institution of Eminence), Manipal, Karnataka", note: "Thesis on the political economy of China's ICT industry. Supervised by Dr Amrita Jash and Dr Anand V." }
+  - { years: "2017–2019", degree: "Master's in Politics, specialisation in International Relations", place: "Jawaharlal Nehru University, New Delhi" }
+  - { years: "2015–2017", degree: "Master of Arts in Political Science", place: "Indira Gandhi National Open University" }
+  - { years: "2012–2015", degree: "Bachelor's in Political Science", place: "University of Delhi" }
+
+appointments:
+  - { years: "2026–present", role: "Assistant Professor", place: "School of Liberal Arts and Sciences, RV University, Bengaluru", from: "July 2026" }
+  - { years: "2025–2026", role: "Assistant Professor", place: "PES University, Bengaluru", from: "December 2025 – May 2026" }
+  - { years: "2022–2025", role: "Teaching Assistant", place: "Manipal Academy of Higher Education, Manipal", from: "April 2022 – March 2025" }
+
+fellowships:
+  - years: "2026"
+    role: "Visiting Fellow (FDDI Fellow)"
+    color: cobalt
+    place: "Fudan Development Institute, Fudan University, Shanghai"
+    when: "June 2026"
+    detail: "Research project: Domestic AI Development Models of the United States and China and Their Implications for Global AI Governance: A Comparative Political Economy Analysis."
+  - years: "2025–present"
+    role: "Affiliate Research Fellow"
+    color: jade
+    place: "National Yang Ming Chiao Tung University (NYCU), Hsinchu, Taiwan"
+    when: "June 2025 – present"
+    detail: "Research project: Chip Era and Digital Governance."
+  - years: "2025"
+    role: "MoFA Taiwan Fellow"
+    color: jade
+    place: "Ministry of Foreign Affairs, Taiwan; Visiting Scholar, Institute for National Defence and Security Research, Taipei"
+    when: "2025"
+    detail: "Research project: Taiwan's Role in the Semiconductor Supply Chain: Exploring the Scope of Diversification under the New Southbound Policy."
+  - years: "2024–2025"
+    role: "US–India Artificial Intelligence Fellow"
+    color: saffron
+    place: "Observer Research Foundation America, Washington, DC"
+    when: "October 2024 – September 2025"
+    detail: "Researched pathways for US–India collaboration in AI compute infrastructure; contributed to a vision document on US–India AI collaboration; presented policy recommendations as part of a delegation at the US Department of State, Washington, DC; delegate at special sessions of the Raisina Dialogue in Abu Dhabi and New Delhi."
+  - years: "2024–2025"
+    role: "Network for Advanced Study of China (NASC) Fellow"
+    color: berry
+    place: "Takshashila Institution, Bengaluru"
+    when: "2024–2025"
+    detail: "Researched the political economy of China's ICT development, producing the paper “China as a New Developmental State: Examining the Multi-actor Model in the ICT Industry”."
+
+internships:
+  - { when: "November – December 2020", role: "Research Assistant Intern", place: "Institute of Chinese Studies, New Delhi", detail: "Research on the impact of AI on US–China strategic stability and on China's AI development philosophy." }
+  - { when: "June – July 2020", role: "Policy Research Intern", place: "Office of Amee Yajnik, Member of Parliament (Rajya Sabha)", detail: "Research on gender policy issues after COVID-19." }
+  - { when: "May – September 2020", role: "Foreign Policy Research Intern", place: "Foreign Policy Research Centre, New Delhi", detail: "Research on China's emerging foreign policy directions." }
+
+awards:
+  - { year: "2025", title: "Best Paper Award", by: "NASC Academic Conference, Takshashila Institution" }
+  - { year: "2024", title: "Best Paper Award", by: "All India Conference of East Asian Studies" }
+  - { year: "2021", title: "Dr TMA Pai Fellowship", by: "Manipal Academy of Higher Education" }
+  - { year: "2020", title: "UGC National Eligibility Test (NET) for Assistant Professor, Political Science", by: "99.7 percentile" }
+  - { year: "2015", title: "S.L. Memorial Award", by: "University of Delhi" }
+
+service:
+  - "Member, Transit Asia Research Network"
+  - "Member, Immersive India Program Committee, RV University"
+  - "Member, Internal Quality Advisory Council Committee, RV University"
+  - "Editorial member, STSFor (Science, Technology and Security Forum), MAHE research group"
+
+training:
+  - "Research Methodology and Use of Chinese Sources in Research, Institute of Chinese Studies, New Delhi (2023)"
+  - "Research Methodology in Chinese Studies, Institute of Chinese Studies, New Delhi (2022)"
+  - "Capacity Building in Research in Political Science and International Relations, Mahatma Gandhi University, Kottayam"
+  - "Research and Publication Ethics, Manipal Academy of Higher Education"
+  - "Summer workshop on Women in Political Economy, Max Planck Institute for the Study of Societies, Cologne (September 2025)"
+
+teaching:
+  - place: "RV University, Bengaluru"
+    role: "Assistant Professor"
+    when: "July 2026 – present"
+    courses: ["Introduction to International Relations", "Indian Foreign Policy", "International Political Economy", "Politics of South Asia"]
+    notes: ["Mentoring five undergraduate students."]
+  - place: "PES University, Bengaluru"
+    role: "Assistant Professor"
+    when: "December 2025 – May 2026"
+    courses: ["Introduction to Geopolitics", "Indian Government and Politics", "International Business", "International Relations and Media"]
+    notes: ["Curriculum development: pedagogy, case-study selection, simulation activities, study tours and industry engagement.", "Supervised 12 final-year undergraduate dissertations.", "Mentored 42 students."]
+  - place: "Manipal Academy of Higher Education, Manipal"
+    role: "Teaching Assistant"
+    when: "April 2022 – March 2025"
+    courses: ["Indian Government and Politics", "Comparative Government", "International Relations Theory", "Science, Technology and Geopolitics"]
+    notes: []

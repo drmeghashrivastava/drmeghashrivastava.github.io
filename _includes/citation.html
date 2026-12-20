@@ -1,12 +1,17 @@
 {%- assign pub = include.pub -%}
 <li class="citation" data-type="{{ pub.type }}" data-year="{{ pub.year }}">
-  <span class="citation__year">{{ pub.year }}</span>
+  <span class="citation__year">{% if pub.year %}{{ pub.year }}{% else %}n.d.{% endif %}</span>
   <div class="citation__body">
-    <p class="citation__title">{% if pub.url and pub.url != "" %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</p>
-    <p class="citation__ref">{{ pub.authors }}. <cite>{{ pub.venue }}</cite>{% if pub.details %}, {{ pub.details }}{% endif %}.</p>
-    {%- if pub.doi or pub.pdf or pub.abstract %}
+    <p class="citation__title">
+      {%- if pub.url and pub.url != "" %}<a href="{{ pub.url }}">{{ pub.title }}</a>
+      {%- elsif pub.doi and pub.doi != "" %}<a href="https://doi.org/{{ pub.doi }}">{{ pub.title }}</a>
+      {%- else %}{{ pub.title }}{% endif -%}
+      {%- if pub.status %} <span class="citation__status">{{ pub.status }}</span>{% endif -%}
+    </p>
+    <p class="citation__ref">{% if pub.authors %}{% assign last = pub.authors | slice: -1 %}{{ pub.authors }}{% if last != "." %}.{% endif %} {% endif %}{% if pub.type == "chapter" %}In {% endif %}<cite>{{ pub.venue }}</cite>{% if pub.details %}, {{ pub.details }}{% endif %}.</p>
+    {%- if pub.doi or pub.pdf %}
     <p class="citation__links">
-      {%- if pub.doi and pub.doi != "" %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif -%}
+      {%- if pub.doi and pub.doi != "" %}<a href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a>{% endif -%}
       {%- if pub.pdf and pub.pdf != "" %}<a href="{{ pub.pdf | relative_url }}">PDF</a>{% endif -%}
     </p>
     {%- endif %}
