@@ -1,6 +1,6 @@
-# meghashrivastava.github.io
+# drmeghashrivastava.github.io
 
-Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served by GitHub Pages at <https://meghashrivastava.github.io/>.
+Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served by GitHub Pages at <https://drmeghashrivastava.github.io/>.
 
 ## Updating content (no design code needed)
 
