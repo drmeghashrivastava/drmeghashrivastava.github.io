@@ -53,6 +53,7 @@
   venue: "Strategic Analysis"
   details: "47(1), 19–29"
   doi: "10.1080/09700161.2023.2181424"
+  featured: true
 
 # Book chapters
 - type: chapter
