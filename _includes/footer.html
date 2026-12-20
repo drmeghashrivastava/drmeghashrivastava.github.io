@@ -1,0 +1,9 @@
+{%- assign p = site.data.profile -%}
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <p class="site-footer__name">{{ p.honorific }} {{ p.name }}</p>
+    <p class="site-footer__fields">{{ p.fields | join: ", " }}</p>
+    {% include profile-links.html class="profile-links--footer" %}
+    <p class="site-footer__meta">&copy; {{ site.time | date: "%Y" }} {{ p.name }}. Last updated {{ site.time | date: "%-d %B %Y" }}.</p>
+  </div>
+</footer>

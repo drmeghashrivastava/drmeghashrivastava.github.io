@@ -1,0 +1,17 @@
+{%- assign pub = include.pub -%}
+<li class="citation" data-type="{{ pub.type }}" data-year="{{ pub.year }}">
+  <span class="citation__year">{{ pub.year }}</span>
+  <div class="citation__body">
+    <p class="citation__title">{% if pub.url and pub.url != "" %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</p>
+    <p class="citation__ref">{{ pub.authors }}. <cite>{{ pub.venue }}</cite>{% if pub.details %}, {{ pub.details }}{% endif %}.</p>
+    {%- if pub.doi or pub.pdf or pub.abstract %}
+    <p class="citation__links">
+      {%- if pub.doi and pub.doi != "" %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif -%}
+      {%- if pub.pdf and pub.pdf != "" %}<a href="{{ pub.pdf | relative_url }}">PDF</a>{% endif -%}
+    </p>
+    {%- endif %}
+    {%- if pub.abstract and pub.abstract != "" %}
+    <details class="citation__abstract"><summary>Abstract</summary><p>{{ pub.abstract }}</p></details>
+    {%- endif %}
+  </div>
+</li>

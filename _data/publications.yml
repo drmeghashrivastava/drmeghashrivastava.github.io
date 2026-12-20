@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────────────────────
+#  Publications. Add verified entries only; newest first is not required
+#  (pages sort by year). Set `featured: true` to show one on the homepage.
+#
+#  type: journal | chapter | policy | working | conference
+#
+#  Example (copy, remove the leading "# " and fill in):
+# - type: journal
+#   year: 2025
+#   title: "Article title"
+#   authors: "Shrivastava, M. and Co-author, A."
+#   venue: "Journal Name"
+#   details: "12(3), 45–67"
+#   doi: "10.xxxx/xxxxx"
+#   pdf: "/assets/files/papers/article.pdf"
+#   url: ""
+#   abstract: >-
+#     Abstract text.
+#   featured: true
+# ─────────────────────────────────────────────────────────────
+[]

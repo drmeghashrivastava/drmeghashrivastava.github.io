@@ -1,0 +1,20 @@
+# Research interests, in display order. `id` links interests to projects
+# (see `themes` in each file in _projects/). TODO: review each summary.
+- id: geopolitics
+  title: Geopolitics of technology
+  summary: How control over technology shapes power, alliances and rivalry between states.
+- id: china-ict
+  title: China's ICT and semiconductor policies
+  summary: Industrial policy, state support and the drive for self-reliance in China's digital and chip sectors.
+- id: ai-governance
+  title: AI governance and political economy
+  summary: Who writes the rules for artificial intelligence, and who captures its economic gains.
+- id: us-china
+  title: US–China technological competition
+  summary: Export controls, investment screening and the contest for technological leadership.
+- id: taiwan
+  title: Taiwan's semiconductor industry
+  summary: Taiwan's place in global chip supply chains and what it means for regional security.
+- id: global-governance
+  title: Global technology governance
+  summary: Standards bodies, multilateral forums and the fragmentation of the global technology order.

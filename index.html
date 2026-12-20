@@ -1,0 +1,127 @@
+---
+layout: default
+body_class: is-home
+---
+{%- assign p = site.data.profile -%}
+{%- assign projects = site.projects | sort: "order" -%}
+{%- assign featured = site.data.publications | where: "featured", true | sort: "year" | reverse -%}
+{%- assign recent = site.data.engagements | sort: "date" | reverse -%}
+
+<section class="hero{% if p.portrait == "" and site.show_placeholders != true %} hero--text-only{% endif %}" aria-labelledby="hero-name">
+  <div class="hero__nameplate">
+    <h1 class="hero__name" id="hero-name">
+      <span class="hero__honorific">{{ p.honorific }}</span>
+      <span class="hero__line hero__line--first"><span>Megha</span></span>
+      <span class="hero__line hero__line--last"><span>Shrivastava</span></span>
+    </h1>
+    {%- if p.designation != "" or p.affiliation != "" %}
+    <p class="hero__role">
+      {{ p.designation }}{% if p.designation != "" and p.affiliation != "" %}, {% endif %}
+      {%- if p.affiliation_url != "" %}<a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a>{% else %}{{ p.affiliation }}{% endif %}
+    </p>
+    {%- else %}
+    <p class="hero__role">{% include placeholder.html label="Designation, Department, Institution" %}</p>
+    {%- endif %}
+  </div>
+
+  <div class="hero__panel">
+    <ul class="hero__fields" aria-label="Fields">
+      {%- for f in p.fields %}<li>{{ f }}</li>{% endfor %}
+    </ul>
+    {%- if p.portrait != "" %}
+    <figure class="hero__portrait">
+      <img src="{{ p.portrait | relative_url }}" alt="{{ p.portrait_alt }}" width="900" height="1125" fetchpriority="high">
+    </figure>
+    {%- elsif site.show_placeholders %}
+    <figure class="hero__portrait hero__portrait--empty">{% include placeholder.html block=true label="Portrait, 4:5" %}</figure>
+    {%- endif %}
+  </div>
+
+  <div class="hero__intro">
+    <p class="hero__lead">{{ p.lead }}</p>
+    <p class="hero__text">{{ p.intro }}</p>
+    <div class="hero__actions">
+      {%- if p.cv != "" %}
+      <a class="button" href="{{ p.cv | relative_url }}">Download CV <span class="button__meta">PDF</span></a>
+      {%- else %}{% include placeholder.html label="Download CV (PDF)" %}{% endif %}
+      {% include profile-links.html %}
+    </div>
+  </div>
+</section>
+
+<section class="band band--parchment research-map" aria-labelledby="interests-heading">
+  <div class="band__inner">
+    <header class="research-map__head">
+      <h2 class="display" id="interests-heading">Research interests</h2>
+      <p class="research-map__note">Six fields, four current projects. A filled mark shows where a project takes up a field; follow a column to see how each project draws the fields together.</p>
+    </header>
+    {% include research-map.html %}
+  </div>
+</section>
+
+{%- if featured.size > 0 or site.show_placeholders %}
+<section class="band selected-pubs" aria-labelledby="pubs-heading">
+  <div class="band__inner selected-pubs__grid">
+    <header class="section-aside">
+      <h2 class="section-aside__title" id="pubs-heading">Selected publications</h2>
+      <a class="text-link" href="{{ '/publications/' | relative_url }}">All publications</a>
+    </header>
+    {%- if featured.size > 0 %}
+    <ol class="citations">
+      {%- for pub in featured limit: 4 %}{% include citation.html pub=pub %}{% endfor %}
+    </ol>
+    {%- else %}
+    <div>{% include placeholder.html block=true label="Selected publications: add verified entries to _data/publications.yml with featured: true" %}</div>
+    {%- endif %}
+  </div>
+</section>
+{%- endif %}
+
+<section class="band band--white projects-showcase" aria-labelledby="projects-heading">
+  <div class="band__inner projects-showcase__grid">
+    <header class="section-aside section-aside--sticky">
+      <h2 class="section-aside__title" id="projects-heading">Current projects</h2>
+      <p class="section-aside__note">Research directions in progress.</p>
+      <a class="text-link" href="{{ '/research/' | relative_url }}">Research overview</a>
+    </header>
+    <div class="projects-list">
+      {%- for pr in projects %}
+      <article class="project-entry">
+        <h3 class="project-entry__title"><a href="{{ pr.url | relative_url }}">{{ pr.title }}</a></h3>
+        <p class="project-entry__question">{{ pr.question }}</p>
+        <p class="project-entry__themes">
+          {%- for t in pr.themes -%}
+            {%- assign it = site.data.interests | where: "id", t | first -%}
+            <a href="#interest-{{ it.id }}">{{ it.title }}</a>
+          {%- endfor -%}
+        </p>
+      </article>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{%- if recent.size > 0 or site.show_placeholders %}
+<section class="band band--parchment engagements-recent" aria-labelledby="eng-heading">
+  <div class="band__inner">
+    <header class="engagements-recent__head">
+      <h2 class="section-aside__title" id="eng-heading">Recent engagements</h2>
+      <a class="text-link" href="{{ '/engagement/' | relative_url }}">All engagements</a>
+    </header>
+    {%- if recent.size > 0 %}
+    <ol class="timeline timeline--compact">
+      {%- for e in recent limit: 4 %}
+      <li class="timeline__item">
+        <time class="timeline__date" datetime="{{ e.date | date: '%Y-%m-%d' }}">{{ e.date | date: "%b %Y" }}</time>
+        <p class="timeline__type">{{ e.type | capitalize }}</p>
+        <p class="timeline__title">{% if e.url and e.url != "" %}<a href="{{ e.url }}">{{ e.title }}</a>{% else %}{{ e.title }}{% endif %}</p>
+        <p class="timeline__where">{{ e.event }}{% if e.place %}, {{ e.place }}{% endif %}</p>
+      </li>
+      {%- endfor %}
+    </ol>
+    {%- else %}
+    {% include placeholder.html block=true label="Recent fellowships, talks and policy engagements: add verified entries to _data/engagements.yml" %}
+    {%- endif %}
+  </div>
+</section>
+{%- endif %}

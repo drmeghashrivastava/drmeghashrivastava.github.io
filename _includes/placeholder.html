@@ -1,0 +1,4 @@
+{%- comment -%} Rendered only in local review builds (show_placeholders: true). {%- endcomment -%}
+{%- if site.show_placeholders -%}
+<span class="placeholder{% if include.block %} placeholder--block{% endif %}">{{ include.label }}</span>
+{%- endif -%}

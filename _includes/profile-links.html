@@ -1,0 +1,7 @@
+{%- assign p = site.data.profile -%}
+{%- assign links = p.profiles | where_exp: "x", "x.url != ''" -%}
+<ul class="profile-links{% if include.class %} {{ include.class }}{% endif %}">
+  {%- if p.email != "" %}<li><a href="mailto:{{ p.email }}">Email</a></li>{% endif -%}
+  {%- for l in links %}<li><a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a></li>{% endfor -%}
+  {%- if links.size == 0 and p.email == "" and site.show_placeholders %}<li>{% include placeholder.html label="Email and academic profile links" %}</li>{% endif %}
+</ul>

@@ -1,0 +1,7 @@
+- { title: Home, url: / }
+- { title: About, url: /about/ }
+- { title: Research, url: /research/ }
+- { title: Publications, url: /publications/ }
+- { title: Teaching, url: /teaching/ }
+- { title: Engagement, url: /engagement/ }
+- { title: Contact, url: /contact/ }

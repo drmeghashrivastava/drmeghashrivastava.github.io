@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────────────────────
+#  Profile. Leave a field empty ("") and it is simply not shown.
+#  Fill in only verified information.
+# ─────────────────────────────────────────────────────────────
+name: Megha Shrivastava
+honorific: Dr.
+
+# TODO: verified job title, e.g. "Assistant Professor"
+designation: ""
+# TODO: verified institution and department
+affiliation: ""
+affiliation_url: ""
+
+# Fields shown in the navy panel beside the name.
+fields:
+  - International relations
+  - Geopolitics of technology
+  - Technology policy
+
+# First-person introduction on the homepage. TODO: review wording.
+lead: >-
+  I study the geopolitics of technology: how states compete over, regulate
+  and govern the technologies on which economic and strategic power now depends.
+intro: >-
+  My research centres on China's ICT and semiconductor policies, US–China
+  technological competition and Taiwan's semiconductor industry, and on the
+  political economy of artificial intelligence and its governance.
+
+# TODO: add a portrait at assets/img/portrait.jpg (at least 900 × 1125 px, 4:5)
+portrait: ""
+portrait_alt: "Portrait of Dr. Megha Shrivastava"
+
+# TODO: add the CV at assets/files/cv.pdf and set this to "/assets/files/cv.pdf"
+cv: ""
+
+# TODO: verified institutional email
+email: ""
+
+# Academic profiles. Empty entries are hidden.
+profiles:
+  - { label: "Google Scholar", url: "" }
+  - { label: "ORCID", url: "" }
+  - { label: "SSRN", url: "" }
+  - { label: "ResearchGate", url: "" }
+  - { label: "LinkedIn", url: "" }

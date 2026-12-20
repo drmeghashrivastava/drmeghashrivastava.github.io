@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article class="page project">
+  <header class="page__head">
+    <p class="page__crumb"><a href="{{ '/research/' | relative_url }}">Research</a></p>
+    <h1 class="page__title page__title--project">{{ page.title }}</h1>
+    <p class="page__lede">{{ page.question }}</p>
+  </header>
+  <div class="page__body prose">
+    <p>{{ page.summary }}</p>
+    {{ content }}
+    {% include placeholder.html block=true label="Project description, research questions, methods and outputs to be supplied" %}
+  </div>
+</article>

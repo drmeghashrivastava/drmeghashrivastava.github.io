@@ -1,0 +1,3 @@
+# Local review only: shows marked frames where information is still missing.
+url: "http://localhost:4000"
+show_placeholders: true

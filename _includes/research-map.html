@@ -1,0 +1,37 @@
+{%- comment -%}
+  Interests × projects. Rows come from _data/interests.yml, columns from
+  _projects/*.md; a mark appears where a project lists the interest in `themes`.
+{%- endcomment -%}
+{%- assign projects = site.projects | sort: "order" -%}
+<div class="map" data-map>
+  <table class="map__table">
+    <caption class="visually-hidden">Research interests and the current projects that address each of them</caption>
+    <thead>
+      <tr>
+        <th scope="col" class="map__corner"><span class="visually-hidden">Research interest</span></th>
+        {%- for pr in projects %}
+        <th scope="col" class="map__project" data-col="{{ forloop.index }}">
+          <a href="{{ pr.url | relative_url }}">{{ pr.short_title }}</a>
+        </th>
+        {%- endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {%- for it in site.data.interests %}
+      <tr class="map__row" id="interest-{{ it.id }}">
+        <th scope="row" class="map__interest">
+          <span class="map__title">{{ it.title }}</span>
+          <span class="map__summary">{{ it.summary }}</span>
+        </th>
+        {%- for pr in projects %}
+        {%- if pr.themes contains it.id %}
+        <td class="map__cell is-linked" data-col="{{ forloop.index }}"><span class="map__mark" aria-hidden="true"></span><span class="map__label">{{ pr.short_title }}</span></td>
+        {%- else %}
+        <td class="map__cell" data-col="{{ forloop.index }}"><span class="map__dot" aria-hidden="true"></span><span class="visually-hidden">Not addressed</span></td>
+        {%- endif %}
+        {%- endfor %}
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+</div>

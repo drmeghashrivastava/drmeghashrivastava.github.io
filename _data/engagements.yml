@@ -1,0 +1,14 @@
+# ─────────────────────────────────────────────────────────────
+#  Fellowships, talks, conferences, policy engagements, media.
+#  Add verified entries only.
+#
+#  type: fellowship | talk | conference | policy | workshop | media
+#
+# - type: talk
+#   date: 2026-11-14
+#   title: "Talk title"
+#   event: "Seminar or conference name"
+#   place: "Institution, City"
+#   url: ""
+# ─────────────────────────────────────────────────────────────
+[]

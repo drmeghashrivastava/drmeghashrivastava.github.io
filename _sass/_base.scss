@@ -1,0 +1,54 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--header-h) + 1rem); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+  font: 400 1.125rem/1.6 var(--sans);
+  font-kerning: normal;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--serif); font-weight: 500; line-height: 1.1; color: var(--navy); }
+p, ul, ol, figure { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { color: var(--navy-2); }
+:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+main:focus { outline: none; }
+::selection { background: var(--gold-soft); color: var(--ink); }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+.skip-link {
+  position: absolute; left: 1rem; top: -4rem; z-index: 100;
+  background: var(--navy); color: var(--ivory); padding: .6rem 1rem; font: 500 .875rem var(--ui);
+}
+.skip-link:focus { top: 1rem; }
+
+// Shared text treatments
+.display { font-size: clamp(3rem, 7.2vw, 6.25rem); font-weight: 400; line-height: .95; letter-spacing: -.012em; }
+.text-link {
+  font: 500 .875rem/1.4 var(--ui); color: var(--navy);
+  text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: .35em;
+}
+.text-link:hover { text-decoration-color: currentColor; }
+.button {
+  display: inline-flex; align-items: baseline; gap: .6rem;
+  background: var(--navy); color: var(--ivory); text-decoration: none;
+  font: 500 .9375rem/1 var(--ui); padding: 1rem 1.4rem; border-radius: 1px;
+  transition: background-color .2s;
+}
+.button:hover { background: var(--navy-2); color: var(--ivory); }
+.button__meta { font-size: .75rem; color: var(--gold-soft); letter-spacing: .02em; }
+
+// Local-review placeholders (never rendered on the published site)
+.placeholder {
+  display: inline-block; font: 500 .8125rem/1.4 var(--ui); color: #7A5B30;
+  background: rgba(179, 139, 88, .1); border: 1px dashed var(--gold); padding: .3rem .6rem;
+}
+.placeholder--block { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; min-height: 7rem; padding: 1.5rem; }

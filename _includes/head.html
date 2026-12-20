@@ -1,0 +1,27 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172B4D">
+<link rel="preload" href="{{ '/assets/fonts/cormorant-garamond-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/source-sans-3-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+{% seo %}
+{%- assign p = site.data.profile -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": {{ p.name | jsonify }},
+    "honorificPrefix": {{ p.honorific | jsonify }},
+    "url": {{ site.url | append: site.baseurl | jsonify }}
+    {%- if p.designation != "" %}, "jobTitle": {{ p.designation | jsonify }}{% endif -%}
+    {%- if p.affiliation != "" %}, "affiliation": { "@type": "Organization", "name": {{ p.affiliation | jsonify }} }{% endif -%}
+    {%- if p.portrait != "" %}, "image": {{ p.portrait | absolute_url | jsonify }}{% endif -%},
+    "knowsAbout": [{% for i in site.data.interests %}{{ i.title | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]
+    {%- assign same = site.data.profile.profiles | where_exp: "x", "x.url != ''" -%}
+    {%- if same.size > 0 %}, "sameAs": [{% for s in same %}{{ s.url | jsonify }}{% unless forloop.last %}, {% endunless %}{% endfor %}]{% endif %}
+  }
+}
+</script>

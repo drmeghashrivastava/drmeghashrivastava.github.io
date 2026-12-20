@@ -1,0 +1,48 @@
+# ─────────────────────────────────────────────────────────────
+#  Site settings. Personal details live in _data/profile.yml.
+# ─────────────────────────────────────────────────────────────
+title: Megha Shrivastava
+description: >-
+  Dr. Megha Shrivastava researches the geopolitics of technology: China's ICT
+  and semiconductor policies, US–China technological competition, Taiwan's
+  semiconductor industry and the political economy of AI governance.
+lang: en
+
+url: "https://meghashrivastava.github.io"
+baseurl: ""
+
+# Placeholders are never shown on the published site. Turn them on locally with:
+#   bundle exec jekyll serve --config _config.yml,_config_dev.yml
+show_placeholders: false
+
+author:
+  name: Megha Shrivastava
+
+social:
+  name: Megha Shrivastava
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+sass:
+  style: compressed
+
+collections:
+  projects:
+    output: true
+    permalink: /research/:name/
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - _config_dev.yml
+  - vendor
+  - node_modules
