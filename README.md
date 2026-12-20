@@ -44,4 +44,4 @@ The second config file shows dashed placeholder frames wherever information is s
 
 ## Publishing
 
-GitHub Pages builds from the `main` branch: repository Settings → Pages → Source: Deploy from a branch → `main` / root.
+GitHub Pages builds from the `main` branch (Settings → Pages → Deploy from a branch → `main` / root). The repository must stay named `drmeghashrivastava.github.io` for the site to be served at <https://drmeghashrivastava.github.io/>.
