@@ -40,12 +40,15 @@ body_class: is-home
   <div class="hero__intro">
     <p class="hero__lead">{{ p.lead }}</p>
     <p class="hero__text">{{ p.intro }}</p>
+    {%- assign live_links = p.profiles | where_exp: "x", "x.url != ''" -%}
+    {%- if p.cv != "" or p.email != "" or live_links.size > 0 or site.show_placeholders %}
     <div class="hero__actions">
       {%- if p.cv != "" %}
       <a class="button" href="{{ p.cv | relative_url }}">Download CV <span class="button__meta">PDF</span></a>
       {%- else %}{% include placeholder.html label="Download CV (PDF)" %}{% endif %}
       {% include profile-links.html %}
     </div>
+    {%- endif %}
   </div>
 </section>
 

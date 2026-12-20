@@ -46,6 +46,15 @@
 }
 .hero__portrait--empty { background: var(--ivory); display: flex; }
 
+// Text-only hero: the introduction splits into two voices across the
+// width, serif lead on the left, plain prose under the panel on the right,
+// so the first screen has no empty quarter.
+.hero--text-only .hero__intro { display: contents; }
+.hero--text-only .hero__lead { grid-column: 2 / 8; grid-row: 2; margin-top: clamp(2.5rem, 4.5vw, 4rem); }
+.hero--text-only .hero__text { grid-column: 9 / 14; grid-row: 2; margin-top: clamp(2.5rem, 4.5vw, 4rem); padding-top: 1.95rem; padding-left: 2.5rem; align-self: start; }
+.hero--text-only .hero__actions { grid-column: 9 / 14; grid-row: 3; padding-left: 2.5rem; margin-top: 1.5rem; }
+.hero--text-only .hero__actions:empty { display: none; }
+
 // Until a portrait is supplied the panel holds only the fields, so it
 // stays the height of the nameplate rather than running the full hero.
 .hero--text-only .hero__panel { grid-row: 1; justify-content: flex-end; min-height: 0; padding-top: 2.25rem; padding-bottom: 2.25rem; }
@@ -80,11 +89,15 @@
   .hero__portrait { order: -1; flex: 0 0 42%; width: auto; max-width: 15rem; margin-left: 0; margin-top: -4.5rem; margin-bottom: 0; }
   .hero__portrait::after { transform: translate(-.7rem, .7rem); }
   .hero__intro { grid-column: content; grid-row: 3; padding-right: 0; }
+  .hero--text-only .hero__intro { display: block; }
+  .hero--text-only .hero__lead { margin-top: 0; }
+  .hero--text-only .hero__text, .hero--text-only .hero__actions { padding: 0; margin-top: 1.25rem; }
   @media (prefers-reduced-motion: no-preference) {
     @keyframes wipe { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(-6rem 0 0 0); } }
   }
 }
 @media (max-width: 34rem) {
+  .hero__name { font-size: 19vw; }
   .hero__panel { flex-direction: column; gap: 1.5rem; }
   .hero__portrait { flex: none; width: 70%; max-width: 16rem; margin-top: -4rem; }
 }
