@@ -24,6 +24,10 @@ portrait_alt: "Portrait of Dr. Megha Shrivastava"
 
 cv: /assets/files/Megha-Shrivastava-CV.pdf
 email: megha.shrivastava07@gmail.com
+# Additional addresses shown on the Contact page.
+emails:
+  - meghashrivastava@rvu.edu.in
+  - megha.shrivastava07@gmail.com
 
 profiles:
   - { label: "LinkedIn", url: "https://www.linkedin.com/in/megha-shrivastava-332572181" }

@@ -8,7 +8,9 @@ description: Contact details and academic profiles of Dr. Megha Shrivastava.
 {%- assign p = site.data.profile -%}
 {%- assign links = p.profiles | where_exp: "x", "x.url != ''" -%}
 <section class="contact">
-  <a class="contact__email" href="mailto:{{ p.email }}">{{ p.email }}</a>
+  <ul class="contact__emails">
+    {%- for e in p.emails %}<li><a class="contact__email" href="mailto:{{ e }}">{{ e }}</a></li>{% endfor %}
+  </ul>
   <div class="contact__grid">
     <div class="contact__block">
       <h2 class="contact__label">Institution</h2>

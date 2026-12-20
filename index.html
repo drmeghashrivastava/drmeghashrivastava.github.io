@@ -3,7 +3,6 @@ layout: default
 body_class: is-home
 ---
 {%- assign p = site.data.profile -%}
-{%- assign projects = site.projects | sort: "order" -%}
 {%- assign featured = site.data.publications | where: "featured", true -%}
 {%- assign writing = site.data.publications | where: "type", "commentary" -%}
 {%- assign recent = site.data.engagements | sort: "date" | reverse -%}
@@ -50,16 +49,6 @@ body_class: is-home
       </li>
       {%- endfor %}
     </ol>
-  </div>
-</section>
-
-<section class="band band--navy research-map" aria-labelledby="interests-heading">
-  <div class="band__inner">
-    <header class="research-map__head">
-      <h2 class="display" id="interests-heading">Research interests</h2>
-      <p class="research-map__note">Six fields and four current projects. Each coloured thread is a project; a mark shows where it takes up a field.</p>
-    </header>
-    {% include research-map.html %}
   </div>
 </section>
 

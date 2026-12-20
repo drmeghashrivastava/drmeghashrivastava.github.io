@@ -106,7 +106,8 @@
 
 // -- Contact ----------------------------------------------------------------
 .contact { max-width: var(--max); margin: 0 auto; padding: clamp(3rem, 6vw, 5rem) var(--pad) 0; }
-.contact__email { display: inline-block; font: 400 clamp(1.75rem, 5vw, 3.75rem)/1.1 var(--serif); color: var(--navy); text-decoration: underline; text-decoration-color: var(--saffron); text-decoration-thickness: 3px; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.contact__emails { display: grid; gap: .6rem; }
+.contact__email { display: inline-block; font: 500 clamp(1.05rem, 1.8vw, 1.25rem)/1.4 var(--sans); color: var(--navy); text-decoration: underline; text-decoration-color: var(--saffron); text-decoration-thickness: 2px; text-underline-offset: .25em; overflow-wrap: anywhere; }
 .contact__email:hover { color: var(--cobalt); }
 .contact__grid { margin-top: clamp(2.5rem, 5vw, 4rem); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
 .contact__block { border-top: 2px solid var(--navy); padding-top: 1rem; }
@@ -115,3 +116,4 @@
 .split--heading-only { padding-top: clamp(3.5rem, 6vw, 5rem); }
 .split--heading-only .split__title { grid-column: 1 / -1; font-size: clamp(1.9rem, 3vw, 2.5rem); font-weight: 400; }
 .split--heading-only + .split { padding-top: 1.5rem; }
+.plain-list--serif li { font: 500 1.4rem/1.3 var(--serif); color: var(--ink); }

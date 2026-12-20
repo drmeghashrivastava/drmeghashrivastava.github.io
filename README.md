@@ -9,7 +9,6 @@ Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served
 | Name, title, affiliation, biography, CV, email, profile links | `_data/profile.yml` |
 | Education, appointments, fellowships, awards, teaching, service | `_data/cv.yml` |
 | Research interests | `_data/interests.yml` |
-| Research projects (one file each) | `_projects/*.md` |
 | Publications | `_data/publications.yml` |
 | Fellowships, talks, conferences, policy work | `_data/engagements.yml` |
 | Menu | `_data/navigation.yml` |
@@ -20,11 +19,9 @@ Any field left empty (`""`) is simply not shown. Each data file has a commented 
 
 **CV:** replace `assets/files/Megha-Shrivastava-CV.pdf` with the new PDF (same file name). The public copy omits the phone number.
 
-**Colour code:** each research project has a colour (`color:` in its `_projects/` file: cobalt, jade, saffron or berry). Fellowships in `_data/cv.yml` use the same colours to show which project they fed.
+**Colours:** fellowships in `_data/cv.yml` take a `color:` (cobalt, jade, saffron, berry or navy).
 
 **Featured publication on the homepage:** add `featured: true` to its entry.
-
-**Linking a project to interests:** list interest `id`s from `_data/interests.yml` under `themes:` in the project file. The research map on the homepage updates itself.
 
 ## Previewing locally
 
