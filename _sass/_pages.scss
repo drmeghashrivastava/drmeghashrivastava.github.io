@@ -1,13 +1,9 @@
-// -- Page header band: each page owns a colour ---------------------------
-.page-head { background: var(--c); color: var(--on); }
-.page-head__inner { max-width: var(--max); margin: 0 auto; padding: clamp(3.5rem, 8vw, 6.5rem) var(--pad) clamp(3rem, 6vw, 4.5rem); }
-.page-head__title { color: inherit; font-size: clamp(3.25rem, 8vw, 6.75rem); font-weight: 400; line-height: .95; letter-spacing: -.014em; max-width: 14ch; }
-.page-head__title--long { font-size: clamp(2.4rem, 5vw, 4.5rem); line-height: 1.02; max-width: 24ch; }
-.page-head__lede { margin-top: 1.5rem; max-width: 44ch; font: italic 400 clamp(1.25rem, 2vw, 1.6rem)/1.35 var(--serif); opacity: .92; }
-.page-head__crumb { margin-bottom: 1.5rem; font: 500 .875rem/1 var(--ui); opacity: .9; }
-.page-head__crumb a { color: inherit; }
-.page-head :focus-visible { outline-color: currentColor; }
-.c-saffron.page-head ::selection { background: var(--ivory); }
+// -- Page header: plain title, a short bar in the page's colour, one line --
+.page-head { background: none; color: var(--ink); }
+.page-head__inner { max-width: var(--max); margin: 0 auto; padding: clamp(2.5rem, 5vw, 3.75rem) var(--pad) 0; }
+.page-head__title { color: var(--navy); font-size: clamp(2.5rem, 5vw, 3.6rem); font-weight: 500; line-height: 1.02; letter-spacing: -.01em; }
+.page-head__title::after { content: ""; display: block; width: 3.25rem; height: 4px; margin-top: 1rem; border-radius: 4px; background: var(--c); }
+.page-head__lede { margin-top: .9rem; max-width: 62ch; font: 400 clamp(1.05rem, 1.4vw, 1.2rem)/1.5 var(--sans); color: var(--slate); }
 
 .page-body { padding-bottom: clamp(3rem, 6vw, 5rem); }
 
