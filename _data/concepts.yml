@@ -1,10 +1,15 @@
 # Concepts shown on the Research page under "Conceptual contributions".
-# Add a `summary:` line to any concept to show a short explanation in its box.
+# `art` picks the illustration in _includes/concept-art.html.
+# Add a `summary:` line to any concept to show a short explanation under its title.
 - title: Polymorphic Governance in China
   color: cobalt
+  art: polymorphic
 - title: New Developmental State with Chinese Characteristics
   color: jade
+  art: developmental
 - title: Strategic Interdependence in India–China Trade and Technology Partnership
   color: saffron
+  art: interdependence
 - title: Domestic Substitution Hypothesis
   color: berry
+  art: substitution
