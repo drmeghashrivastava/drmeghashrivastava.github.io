@@ -1,0 +1,60 @@
+---
+title: Fellowships
+permalink: /fellowships/
+color: navy
+lede: Research fellowships across India, the United States, Taiwan and China, from 2024 to the present.
+description: Research fellowships held by Dr. Megha Shrivastava at Fudan University, NYCU, the Ministry of Foreign Affairs of Taiwan, ORF America and the Takshashila Institution.
+---
+{%- assign fellows = site.data.cv.fellowships -%}
+{%- assign route = fellows | sort: "stop" -%}
+<section class="route" aria-labelledby="route-heading">
+  <div class="route__inner">
+    <h2 class="route__label" id="route-heading">The route, in order</h2>
+    <ol class="route__stops">
+      {%- for f in route %}
+      <li class="route__stop c-{{ f.color }}">
+        <span class="route__dot" aria-hidden="true"></span>
+        <span class="route__year">{{ f.years }}</span>
+        <span class="route__city">{{ f.city }}</span>
+        <span class="route__country">{{ f.country }}</span>
+      </li>
+      {%- endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="fellows" aria-label="Fellowships, most recent first">
+  {%- for f in fellows %}
+  <article class="fellow c-{{ f.color }}">
+    <div class="fellow__panel">
+      <p class="fellow__years">{{ f.years }}</p>
+      {%- if f.when != f.years %}<p class="fellow__when">{{ f.when }}</p>{% endif %}
+      <p class="fellow__place"><span class="fellow__city">{{ f.city }}</span><span class="fellow__country">{{ f.country }}</span></p>
+      <span class="fellow__num" aria-hidden="true">{{ f.stop | prepend: '0' | slice: -2, 2 }}</span>
+    </div>
+    <div class="fellow__body">
+      {%- if f.current %}<p class="fellow__badge">Current</p>{% endif %}
+      <h2 class="fellow__role">{{ f.role }}</h2>
+      <p class="fellow__host">{{ f.host }}</p>
+      {%- if f.also %}<p class="fellow__also">{{ f.also }}</p>{% endif %}
+      {%- if f.project %}
+      <p class="fellow__label">Research project</p>
+      <p class="fellow__project">{{ f.project }}</p>
+      {%- endif %}
+      {%- if f.focus %}
+      <p class="fellow__label">Research focus</p>
+      <p class="fellow__project">{{ f.focus }}</p>
+      {%- endif %}
+      {%- if f.output %}
+      <p class="fellow__label">Paper</p>
+      <p class="fellow__output">&ldquo;{{ f.output }}&rdquo;</p>
+      {%- endif %}
+      {%- if f.highlights %}
+      <ul class="fellow__highlights">
+        {%- for h in f.highlights %}<li>{{ h }}</li>{% endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+  </article>
+  {%- endfor %}
+</section>

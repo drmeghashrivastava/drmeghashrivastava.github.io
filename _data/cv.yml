@@ -11,36 +11,59 @@ appointments:
   - { years: "2022–2025", role: "Teaching Assistant", place: "Manipal Academy of Higher Education, Manipal", from: "April 2022 – March 2025" }
 
 fellowships:
+  # Shown on the Fellowships page, newest first. `stop` orders the route map (oldest = 1).
   - years: "2026"
-    role: "Visiting Fellow (FDDI Fellow)"
-    color: cobalt
-    place: "Fudan Development Institute, Fudan University, Shanghai"
     when: "June 2026"
-    detail: "Research project: Domestic AI Development Models of the United States and China and Their Implications for Global AI Governance: A Comparative Political Economy Analysis."
+    role: "Visiting Fellow (FDDI Fellow)"
+    host: "Fudan Development Institute, Fudan University"
+    city: "Shanghai"
+    country: "China"
+    color: cobalt
+    stop: 5
+    project: "Domestic AI Development Models of the United States and China and Their Implications for Global AI Governance: A Comparative Political Economy Analysis"
   - years: "2025–present"
-    role: "Affiliate Research Fellow"
-    color: jade
-    place: "International Centre for Cultural Studies, National Yang Ming Chiao Tung University (NYCU), Hsinchu, Taiwan"
     when: "June 2025 – present"
-    detail: "Research project: Chip Era and Digital Governance."
-  - years: "2025"
-    role: "MoFA Taiwan Fellow"
+    role: "Affiliate Research Fellow"
+    host: "International Centre for Cultural Studies, National Yang Ming Chiao Tung University (NYCU)"
+    city: "Hsinchu"
+    country: "Taiwan"
     color: jade
-    place: "Ministry of Foreign Affairs, Taiwan; Visiting Scholar, Institute for National Defence and Security Research, Taipei"
+    stop: 4
+    current: true
+    project: "Chip Era and Digital Governance"
+  - years: "2025"
     when: "January – December 2025"
-    detail: "Research project: Taiwan's Role in the Semiconductor Supply Chain: Exploring the Scope of Diversification under the New Southbound Policy."
-  - years: "2024–2025"
-    role: "US–India Artificial Intelligence Fellow"
-    color: saffron
-    place: "Observer Research Foundation America, Washington, DC"
-    when: "October 2024 – September 2025"
-    detail: "Researched pathways for US–India collaboration in AI compute infrastructure; contributed to a vision document on US–India AI collaboration; presented policy recommendations as part of a delegation at the US Department of State, Washington, DC; delegate at special sessions of the Raisina Dialogue in Abu Dhabi and New Delhi."
-  - years: "2024–2025"
-    role: "Network for Advanced Study of China (NASC) Fellow"
+    role: "MoFA Taiwan Fellow"
+    host: "Ministry of Foreign Affairs, Taiwan"
+    also: "Visiting Scholar, Institute for National Defence and Security Research"
+    city: "Taipei"
+    country: "Taiwan"
     color: berry
-    place: "Takshashila Institution, Bengaluru"
+    stop: 3
+    project: "Taiwan's Role in the Semiconductor Supply Chain: Exploring the Scope of Diversification under the New Southbound Policy"
+  - years: "2024–2025"
+    when: "October 2024 – September 2025"
+    role: "US–India Artificial Intelligence Fellow"
+    host: "Observer Research Foundation America"
+    city: "Washington, DC"
+    country: "United States"
+    color: saffron
+    stop: 2
+    focus: "Pathways for US–India collaboration in AI compute infrastructure"
+    highlights:
+      - "Contributed to a vision document on US–India AI collaboration"
+      - "Presented policy recommendations as part of a delegation at the US Department of State, Washington, DC"
+      - "Delegate at special sessions of the Raisina Dialogue in Abu Dhabi and New Delhi"
+  - years: "2024–2025"
     when: "2024–2025"
-    detail: "Researched the political economy of China's ICT development, producing the paper “China as a New Developmental State: Examining the Multi-actor Model in the ICT Industry”."
+    role: "Network for Advanced Study of China (NASC) Fellow"
+    host: "Takshashila Institution"
+    city: "Bengaluru"
+    country: "India"
+    color: navy
+    stop: 1
+    focus: "The political economy of China's ICT development"
+    output: "China as a New Developmental State: Examining the Multi-actor Model in the ICT Industry"
 
 internships:
   - { when: "November – December 2020", role: "Research Assistant Intern", place: "Institute of Chinese Studies, New Delhi", detail: "Research on the impact of AI on US–China strategic stability and on China's AI development philosophy." }

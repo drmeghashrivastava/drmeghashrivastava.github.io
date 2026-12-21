@@ -34,24 +34,6 @@ body_class: is-home
   </div>
 </section>
 
-<section class="band band--white fellowships-home" aria-labelledby="fellowships-heading">
-  <div class="band__inner">
-    <header class="engagements-recent__head">
-      <h2 class="section-aside__title" id="fellowships-heading">Fellowships</h2>
-      <a class="text-link" href="{{ '/about/' | relative_url }}">Education, appointments and awards</a>
-    </header>
-    <ol class="fellowship-strip">
-      {%- for f in site.data.cv.fellowships %}
-      <li class="fellowship-strip__item c-{{ f.color }}">
-        <span class="fellowship-strip__years">{{ f.years }}</span>
-        <span class="fellowship-strip__role">{{ f.role }}</span>
-        <span class="fellowship-strip__place">{{ f.place | split: ";" | first }}</span>
-      </li>
-      {%- endfor %}
-    </ol>
-  </div>
-</section>
-
 <section class="band selected-pubs" aria-labelledby="pubs-heading">
   <div class="band__inner selected-pubs__grid">
     <header class="section-aside">

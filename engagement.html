@@ -2,23 +2,10 @@
 title: Academic engagement
 permalink: /engagement/
 color: berry
-lede: Fellowships, invited lectures, conference papers, panels, policy engagement and media.
-description: Fellowships, talks, conference presentations and policy engagements of Dr. Megha Shrivastava.
+lede: Invited lectures, conference papers, panels, policy engagement and media.
+description: Talks, conference presentations and policy engagements of Dr. Megha Shrivastava.
 ---
 {%- assign items = site.data.engagements | sort: "date" | reverse -%}
-<section class="split">
-  <h2 class="split__title">Fellowships</h2>
-  <ol class="split__body fellowship-strip fellowship-strip--page">
-    {%- for f in site.data.cv.fellowships %}
-    <li class="fellowship-strip__item c-{{ f.color }}">
-      <span class="fellowship-strip__years">{{ f.when }}</span>
-      <span class="fellowship-strip__role">{{ f.role }}</span>
-      <span class="fellowship-strip__place">{{ f.place }}</span>
-    </li>
-    {%- endfor %}
-  </ol>
-</section>
-
 <section class="split split--wide" data-filter-root>
   <h2 class="split__title">Talks, conferences and appearances</h2>
   <div class="split__body">

@@ -11,7 +11,7 @@ Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served
 | Research interests | `_data/interests.yml` |
 | Conceptual contributions (Research page) | `_data/concepts.yml` (add `summary:` to show an explanation) |
 | Publications | `_data/publications.yml` |
-| Fellowships, talks, conferences, policy work | `_data/engagements.yml` |
+| Talks, conferences, policy work | `_data/engagements.yml` |
 | Menu | `_data/navigation.yml` |
 
 Any field left empty (`""`) is simply not shown. Each data file has a commented example to copy.
@@ -20,7 +20,7 @@ Any field left empty (`""`) is simply not shown. Each data file has a commented 
 
 **CV:** replace `assets/files/Megha-Shrivastava-CV.pdf` with the new PDF (same file name). The public copy omits the phone number.
 
-**Colours:** fellowships in `_data/cv.yml` take a `color:` (cobalt, jade, saffron, berry or navy).
+**Fellowships page:** each fellowship in `_data/cv.yml` takes a `color:` (cobalt, jade, saffron, berry or navy), a `city`/`country` and a `stop:` number that orders the route at the top of the page (oldest = 1). Add `current: true` to show a "Current" badge.
 
 **Featured publication on the homepage:** add `featured: true` to its entry.
 
