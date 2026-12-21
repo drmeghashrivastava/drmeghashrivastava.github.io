@@ -3,20 +3,10 @@ title: About
 permalink: /about/
 color: navy
 lede: Assistant Professor, Politics & International Relations, School of Liberal Arts and Sciences, RV University, Bengaluru
-description: Biography, education, academic appointments and awards of Dr. Megha Shrivastava.
+description: Education, academic appointments and awards of Dr. Megha Shrivastava.
 ---
 {%- assign p = site.data.profile -%}
 {%- assign cv = site.data.cv -%}
-<section class="split split--bio">
-  <figure class="split__aside bio-portrait">
-    <img src="{{ p.portrait_small | relative_url }}" alt="{{ p.portrait_alt }}" width="480" height="600" loading="lazy">
-    <a class="button button--saffron" href="{{ p.cv | relative_url }}" download>Download CV <span class="button__meta">PDF</span></a>
-  </figure>
-  <div class="split__body prose">
-    {%- for para in p.bio %}<p{% if forloop.first %} class="prose__lead"{% endif %}>{{ para }}</p>{% endfor %}
-  </div>
-</section>
-
 <section class="split">
   <h2 class="split__title">Education</h2>
   <ol class="split__body entries">
