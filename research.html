@@ -5,6 +5,8 @@ color: jade
 lede: International political economy, global technology policy, US–China relations, the geopolitics of emerging technologies, and state–business relations in China.
 description: Research interests of Dr. Megha Shrivastava on the geopolitics of technology, China's ICT and semiconductor policies and AI governance.
 ---
+<div class="rs-layout">
+<div class="rs-main">
 <section class="split">
   <h2 class="split__title">Overview</h2>
   <div class="split__body prose">
@@ -45,3 +47,26 @@ description: Research interests of Dr. Megha Shrivastava on the geopolitics of t
     <li>Political, security and economic trend analysis</li>
   </ul>
 </section>
+</div>
+
+  <aside class="rs-aside" aria-label="Ongoing work and supervision">
+    <section class="rs-panel" aria-labelledby="wp-heading">
+      <h2 class="rs-panel__title" id="wp-heading">Working papers and ongoing research</h2>
+      <ul class="rs-papers">
+        {%- for w in site.data.working_papers %}
+        <li class="rs-paper c-{{ w.color }}">
+          <h3 class="rs-paper__theme">{{ w.theme }}</h3>
+          <p class="rs-paper__question">{{ w.question }}</p>
+          <p class="rs-paper__title">{{ w.title }}</p>
+        </li>
+        {%- endfor %}
+      </ul>
+    </section>
+    <section class="rs-panel rs-panel--quiet" aria-labelledby="sup-heading">
+      <h2 class="rs-panel__title" id="sup-heading">Supervision of student research projects</h2>
+      <ul class="rs-supervision">
+        {%- for t in site.data.supervision %}<li>{{ t }}</li>{% endfor %}
+      </ul>
+    </section>
+  </aside>
+</div>

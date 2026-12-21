@@ -10,6 +10,8 @@ Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served
 | Education, appointments, fellowships, awards, teaching, service | `_data/cv.yml` |
 | Research interests | `_data/interests.yml` |
 | Conceptual contributions (Research page) | `_data/concepts.yml` (add `summary:` to show an explanation; `art:` picks the illustration in `_includes/concept-art.html`) |
+| Working papers and ongoing research (Research page, right column) | `_data/working_papers.yml` (theme, question, title) |
+| Supervised student projects (Research page, right column) | `_data/supervision.yml` |
 | Publications | `_data/publications.yml` |
 | Talks, conferences, policy work | `_data/engagements.yml` |
 | Menu | `_data/navigation.yml` |

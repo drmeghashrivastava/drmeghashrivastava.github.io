@@ -1,0 +1,14 @@
+# Working papers and ongoing research (Research page, right column).
+# theme: broad heading · question: one-line question the work asks · title: the paper
+- theme: Chips under export controls
+  color: cobalt
+  question: What happened to China's memory and legacy chip makers after the 2022 US export controls, and how have they adapted?
+  title: China's memory and legacy chip industry after 2022 US export control measures
+- theme: AI infrastructure and autonomy
+  color: jade
+  question: Why doesn't building more AI infrastructure guarantee technological autonomy, and where are the limits?
+  title: The Political Economy of AI Infrastructure Expansion and Limits on Technological Autonomy
+- theme: Chinese tech firms in Europe
+  color: berry
+  question: How has Huawei reshaped its strategy in Europe since 2010, and how have European governments and markets responded?
+  title: "Huawei’s Evolving Internationalisation Strategy in Europe: Responses and Realignments, 2010–2026"
