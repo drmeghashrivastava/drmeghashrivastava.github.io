@@ -1,56 +1,69 @@
 ---
+layout: default
 title: Fellowships
 permalink: /fellowships/
-color: navy
-lede: Research fellowships across India, the United States, Taiwan and China, from 2024 to the present.
 description: Research fellowships held by Dr. Megha Shrivastava at Fudan University, NYCU, the Ministry of Foreign Affairs of Taiwan, ORF America and the Takshashila Institution.
+body_class: page-fellowships
 ---
 {%- assign fellows = site.data.cv.fellowships -%}
 {%- assign route = fellows | sort: "stop" -%}
-<section class="route" aria-labelledby="route-heading">
-  <div class="route__inner">
-    <h2 class="route__label" id="route-heading">The route, in order</h2>
-    <ol class="route__stops">
-      {%- for f in route %}
-      <li class="route__stop c-{{ f.color }}">
-        <span class="route__dot" aria-hidden="true"></span>
-        <span class="route__year">{{ f.years }}</span>
-        <span class="route__city">{{ f.city }}</span>
-        <span class="route__country">{{ f.country }}</span>
-      </li>
-      {%- endfor %}
-    </ol>
-  </div>
-</section>
+{%- comment -%} Points along the route curve M60 190 Q500 -30 940 190, at t = 0, .25, .5, .75, 1 {%- endcomment -%}
+{%- assign xs = "60,280,500,720,940" | split: "," -%}
+{%- assign ys = "190,107.5,80,107.5,190" | split: "," -%}
+<header class="fx-hero">
+  <div class="fx-hero__inner">
+    <h1 class="fx-hero__title">Fellowships</h1>
+    <p class="fx-hero__lede">Five research fellowships in five cities, across India, the United States, Taiwan and China, from 2024 to the present.</p>
 
-<section class="fellows" aria-label="Fellowships, most recent first">
+    <figure class="fx-route" aria-label="Fellowship cities in order: {% for f in route %}{{ f.city }}{% unless forloop.last %}, {% endunless %}{% endfor %}">
+      <svg class="fx-route__svg" viewBox="0 0 1000 240" aria-hidden="true" focusable="false">
+        <path class="fx-route__shadow" d="M60 190 Q500 -30 940 190" />
+        <path class="fx-route__line" d="M60 190 Q500 -30 940 190" />
+        {%- for f in route %}
+        {%- assign i = forloop.index0 %}
+        <circle class="fx-route__halo fx-{{ f.color }}" cx="{{ xs[i] }}" cy="{{ ys[i] }}" r="17" />
+        <circle class="fx-route__dot fx-{{ f.color }}" cx="{{ xs[i] }}" cy="{{ ys[i] }}" r="9" />
+        {%- endfor %}
+      </svg>
+      <ol class="fx-route__stops">
+        {%- for f in route %}
+        {%- assign i = forloop.index0 %}
+        <li class="fx-route__stop fx-{{ f.color }}" style="left: {{ xs[i] | plus: 0 | divided_by: 10.0 }}%; top: {{ ys[i] | plus: 0 | divided_by: 2.4 | round: 2 }}%;">
+          <span class="fx-route__city">{{ f.city }}</span>
+          <span class="fx-route__year">{{ f.years }}</span>
+        </li>
+        {%- endfor %}
+      </ol>
+    </figure>
+  </div>
+</header>
+
+<section class="fx-board" aria-label="Fellowships, most recent first">
   {%- for f in fellows %}
-  <article class="fellow c-{{ f.color }}">
-    <div class="fellow__panel">
-      <p class="fellow__years">{{ f.years }}</p>
-      {%- if f.when != f.years %}<p class="fellow__when">{{ f.when }}</p>{% endif %}
-      <p class="fellow__place"><span class="fellow__city">{{ f.city }}</span><span class="fellow__country">{{ f.country }}</span></p>
-      <span class="fellow__num" aria-hidden="true">{{ f.stop | prepend: '0' | slice: -2, 2 }}</span>
+  <article class="fx-tile fx-tile--{{ forloop.index }} c-{{ f.color }}">
+    <span class="fx-tile__mark" aria-hidden="true">{{ f.city | split: "," | first }}</span>
+    <div class="fx-tile__top">
+      <p class="fx-tile__when">{{ f.when }}</p>
+      {%- if f.current %}<p class="fx-tile__now">Current</p>{% endif %}
     </div>
-    <div class="fellow__body">
-      {%- if f.current %}<p class="fellow__badge">Current</p>{% endif %}
-      <h2 class="fellow__role">{{ f.role }}</h2>
-      <p class="fellow__host">{{ f.host }}</p>
-      {%- if f.also %}<p class="fellow__also">{{ f.also }}</p>{% endif %}
+    <h2 class="fx-tile__role">{{ f.role }}</h2>
+    <p class="fx-tile__host">{{ f.host }}<span class="fx-tile__city">, {{ f.city }}, {{ f.country }}</span></p>
+    {%- if f.also %}<p class="fx-tile__also">{{ f.also }}</p>{% endif %}
+    <div class="fx-tile__work">
       {%- if f.project %}
-      <p class="fellow__label">Research project</p>
-      <p class="fellow__project">{{ f.project }}</p>
+      <p class="fx-tile__label">Research project</p>
+      <p class="fx-tile__project">{{ f.project }}</p>
       {%- endif %}
       {%- if f.focus %}
-      <p class="fellow__label">Research focus</p>
-      <p class="fellow__project">{{ f.focus }}</p>
+      <p class="fx-tile__label">Research focus</p>
+      <p class="fx-tile__project">{{ f.focus }}</p>
       {%- endif %}
       {%- if f.output %}
-      <p class="fellow__label">Paper</p>
-      <p class="fellow__output">&ldquo;{{ f.output }}&rdquo;</p>
+      <p class="fx-tile__label">Paper</p>
+      <p class="fx-tile__project">&ldquo;{{ f.output }}&rdquo;</p>
       {%- endif %}
       {%- if f.highlights %}
-      <ul class="fellow__highlights">
+      <ul class="fx-tile__list">
         {%- for h in f.highlights %}<li>{{ h }}</li>{% endfor %}
       </ul>
       {%- endif %}

@@ -20,7 +20,7 @@ Any field left empty (`""`) is simply not shown. Each data file has a commented 
 
 **CV:** replace `assets/files/Megha-Shrivastava-CV.pdf` with the new PDF (same file name). The public copy omits the phone number.
 
-**Fellowships page:** each fellowship in `_data/cv.yml` takes a `color:` (cobalt, jade, saffron, berry or navy), a `city`/`country` and a `stop:` number that orders the route at the top of the page (oldest = 1). Add `current: true` to show a "Current" badge.
+**Fellowships page:** each fellowship in `_data/cv.yml` takes a `color:` (cobalt, jade, saffron, berry or navy), a `city`/`country`, and a `stop:` number that places it on the route in the page header (oldest = 1). The first entry gets the large tile. Add `current: true` for a "Current" badge.
 
 **Featured publication on the homepage:** add `featured: true` to its entry.
 

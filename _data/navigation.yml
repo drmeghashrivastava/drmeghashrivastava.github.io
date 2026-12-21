@@ -1,8 +1,8 @@
 - { title: Home, url: / }
 - { title: About, url: /about/ }
+- { title: Fellowships, url: /fellowships/ }
 - { title: Research, url: /research/ }
 - { title: Publications, url: /publications/ }
 - { title: Teaching, url: /teaching/ }
 - { title: Engagement, url: /engagement/ }
-- { title: Fellowships, url: /fellowships/ }
 - { title: Contact, url: /contact/ }
