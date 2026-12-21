@@ -105,13 +105,28 @@
 .split .timeline { border-top: 0; }
 
 // -- Contact ----------------------------------------------------------------
-.contact { max-width: var(--max); margin: 0 auto; padding: clamp(3rem, 6vw, 5rem) var(--pad) 0; }
-.contact__emails { display: grid; gap: .6rem; }
-.contact__email { display: inline-block; font: 500 clamp(1.05rem, 1.8vw, 1.25rem)/1.4 var(--sans); color: var(--navy); text-decoration: underline; text-decoration-color: var(--saffron); text-decoration-thickness: 2px; text-underline-offset: .25em; overflow-wrap: anywhere; }
-.contact__email:hover { color: var(--cobalt); }
-.contact__grid { margin-top: clamp(2.5rem, 5vw, 4rem); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
+.connect { --deep: #12403B; background: var(--deep); color: var(--ivory); }
+.connect__inner { max-width: var(--max); margin: 0 auto; padding: clamp(3.5rem, 8vw, 6.5rem) var(--pad) clamp(3.5rem, 7vw, 5.5rem); }
+.connect__title { color: var(--ivory); font: 700 clamp(3.4rem, 9vw, 7rem)/.95 var(--serif); letter-spacing: -.015em; }
+.connect__rule { display: block; width: 7.5rem; height: 6px; margin: clamp(1.75rem, 3vw, 2.5rem) 0; border-radius: 6px; background: var(--saffron); }
+.connect__text { max-width: 46rem; }
+.connect__text p { font: 400 clamp(1.1rem, 1.6vw, 1.35rem)/1.65 var(--sans); color: rgba(250, 248, 244, .9); }
+.connect__text p + p { margin-top: 1.1rem; }
+.connect__actions { margin-top: clamp(2.25rem, 4vw, 3rem); display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem 2rem; }
+.connect__emails, .connect__icons { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .9rem; }
+.connect__pill { display: inline-flex; align-items: center; gap: .8rem; padding: .95rem 1.6rem; border-radius: 999px; background: var(--ivory); color: var(--deep); text-decoration: none; font: 600 clamp(1rem, 1.4vw, 1.15rem)/1.2 var(--ui); overflow-wrap: anywhere; transition: background-color .2s, color .2s; }
+.connect__pill svg { flex: none; width: 1.3rem; height: 1.3rem; fill: currentColor; }
+.connect__pill:hover { background: var(--saffron); color: var(--ink); }
+.connect__icon { display: grid; place-items: center; width: 3.6rem; height: 3.6rem; border-radius: 50%; background: rgba(250, 248, 244, .12); color: var(--ivory); transition: background-color .2s, color .2s; }
+.connect__icon svg { width: 1.55rem; height: 1.55rem; fill: currentColor; }
+.connect__icon:hover { background: var(--saffron); color: var(--ink); }
+.connect a:focus-visible { outline: 3px solid var(--saffron); outline-offset: 3px; }
+
+.contact { max-width: var(--max); margin: 0 auto; padding: clamp(3rem, 6vw, 4.5rem) var(--pad) clamp(3.5rem, 7vw, 5.5rem); }
+.contact__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; }
 .contact__block { border-top: 2px solid var(--navy); padding-top: 1rem; }
 .contact__label { font: 600 .875rem/1.3 var(--ui); color: var(--berry); margin-bottom: .75rem; }
+.contact__reasons { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; }
 @media (max-width: 52rem) { .contact__grid { grid-template-columns: 1fr; } }
 .split--heading-only { padding-top: clamp(3.5rem, 6vw, 5rem); }
 .split--heading-only .split__title { grid-column: 1 / -1; font-size: clamp(1.9rem, 3vw, 2.5rem); font-weight: 400; }

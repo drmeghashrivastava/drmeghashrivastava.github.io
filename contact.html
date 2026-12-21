@@ -1,25 +1,51 @@
 ---
+layout: default
 title: Contact
 permalink: /contact/
-color: navy
-lede: For research collaboration, speaking invitations, media requests and student enquiries.
-description: Contact details and academic profiles of Dr. Megha Shrivastava.
+description: Get in touch with Dr. Megha Shrivastava about research collaboration, talks, media requests and new ideas.
+body_class: page-contact
 ---
 {%- assign p = site.data.profile -%}
 {%- assign links = p.profiles | where_exp: "x", "x.url != ''" -%}
-<section class="contact">
-  <ul class="contact__emails">
-    {%- for e in p.emails %}<li><a class="contact__email" href="mailto:{{ e }}">{{ e }}</a></li>{% endfor %}
-  </ul>
+<section class="connect" aria-labelledby="connect-title">
+  <div class="connect__inner">
+    <h1 class="connect__title" id="connect-title">Let&rsquo;s connect.</h1>
+    <span class="connect__rule" aria-hidden="true"></span>
+    <div class="connect__text">
+      <p>I love talking about new ideas, especially where technology meets power and politics. Chips, AI, China&rsquo;s tech industry, US&ndash;China rivalry, India&rsquo;s place in all of it: if you are thinking about any of these, I would enjoy hearing what you are working on.</p>
+      <p>Write to me about a collaboration, a talk, a media request or a half-formed idea, or simply to say hello.</p>
+    </div>
+    <div class="connect__actions">
+      <ul class="connect__emails">
+        {%- for e in p.emails %}
+        <li><a class="connect__pill" href="mailto:{{ e }}">{% include icon.html name="mail" %}<span>{{ e }}</span></a></li>
+        {%- endfor %}
+      </ul>
+      <ul class="connect__icons">
+        {%- for l in links %}
+        <li><a class="connect__icon" href="{{ l.url }}" rel="me noopener" title="{{ l.label }}">{% include icon.html name=l.icon %}<span class="visually-hidden">{{ l.label }}</span></a></li>
+        {%- endfor %}
+        {%- if p.institution_url %}
+        <li><a class="connect__icon" href="{{ p.institution_url }}" rel="noopener" title="RV University">{% include icon.html name="institution" %}<span class="visually-hidden">RV University</span></a></li>
+        {%- endif %}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact" aria-label="Details">
   <div class="contact__grid">
     <div class="contact__block">
       <h2 class="contact__label">Institution</h2>
       <p>{{ p.designation }}<br>{{ p.unit }}<br>{{ p.affiliation }}</p>
     </div>
     <div class="contact__block">
-      <h2 class="contact__label">Profiles</h2>
-      <ul class="plain-list">
-        {%- for l in links %}<li><a href="{{ l.url }}" rel="me noopener">{{ l.label }}</a></li>{% endfor %}
+      <h2 class="contact__label">Good reasons to write</h2>
+      <ul class="contact__reasons">
+        <li>Research collaboration</li>
+        <li>Talks, panels and lectures</li>
+        <li>Media and policy comment</li>
+        <li>Student enquiries</li>
       </ul>
     </div>
     <div class="contact__block">
