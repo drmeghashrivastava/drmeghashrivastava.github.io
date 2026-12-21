@@ -9,6 +9,7 @@ Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served
 | Name, title, affiliation, biography, CV, email, profile links | `_data/profile.yml` |
 | Education, appointments, fellowships, awards, teaching, service | `_data/cv.yml` |
 | Research interests | `_data/interests.yml` |
+| Conceptual contributions (Research page) | `_data/concepts.yml` (add `summary:` to show an explanation) |
 | Publications | `_data/publications.yml` |
 | Fellowships, talks, conferences, policy work | `_data/engagements.yml` |
 | Menu | `_data/navigation.yml` |

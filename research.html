@@ -21,6 +21,19 @@ description: Research interests of Dr. Megha Shrivastava on the geopolitics of t
 </section>
 
 <section class="split">
+  <h2 class="split__title">Conceptual contributions</h2>
+  <ol class="split__body concepts">
+    {%- for c in site.data.concepts %}
+    <li class="concept c-{{ c.color | default: 'navy' }}">
+      <span class="concept__num" aria-hidden="true">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>
+      <h3 class="concept__title">{{ c.title }}</h3>
+      {%- if c.summary %}<p class="concept__summary">{{ c.summary }}</p>{% endif %}
+    </li>
+    {%- endfor %}
+  </ol>
+</section>
+
+<section class="split">
   <h2 class="split__title">Approach and methods</h2>
   <ul class="split__body plain-list">
     <li>Comparative political economy of state–market relations in technology sectors</li>

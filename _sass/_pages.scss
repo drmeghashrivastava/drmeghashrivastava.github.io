@@ -117,3 +117,12 @@
 .split--heading-only .split__title { grid-column: 1 / -1; font-size: clamp(1.9rem, 3vw, 2.5rem); font-weight: 400; }
 .split--heading-only + .split { padding-top: 1.5rem; }
 .plain-list--serif li { font: 500 1.4rem/1.3 var(--serif); color: var(--ink); }
+
+// -- Conceptual contributions ----------------------------------------------
+.concepts { list-style: none; margin: 0; padding-left: 0; padding-top: 1.5rem; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+.concept { position: relative; background: var(--t); border-top: 4px solid var(--c); padding: 1.4rem 1.5rem 1.6rem; min-height: 10.5rem; display: flex; flex-direction: column; gap: .9rem; }
+.concept__num { font: 600 .8125rem/1 var(--ui); letter-spacing: .12em; color: var(--c); }
+.concept__title { font: 500 clamp(1.35rem, 2vw, 1.6rem)/1.2 var(--serif); color: var(--ink); margin: 0; }
+.concept__summary { font-size: 1rem; line-height: 1.55; color: var(--slate); margin: 0; }
+.c-saffron .concept__num { color: var(--ink); }
+@media (max-width: 640px) { .concepts { grid-template-columns: 1fr; } .concept { min-height: 0; } }
