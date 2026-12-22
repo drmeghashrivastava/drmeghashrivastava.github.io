@@ -15,8 +15,7 @@ body_class: is-home
       <p class="hero__place">School of Liberal Arts and Sciences, {{ p.affiliation }}</p>
       <div class="hero__links">
         <a class="hero__link" href="{{ p.cv | relative_url }}" download>Curriculum Vitae <span class="hero__meta">PDF</span></a>
-        <span class="hero__rule" aria-hidden="true"></span>
-        <a class="hero__link" href="mailto:{{ p.email }}">Email</a>
+        <a class="hero__link" href="mailto:{{ p.email }}">Email <span class="hero__meta">Write to me</span></a>
       </div>
     </div>
   </div>
@@ -27,7 +26,7 @@ body_class: is-home
 
 <section class="about-text" id="about" aria-labelledby="about-heading">
   <div class="about-text__inner">
-    <h2 class="about-text__label" id="about-heading">A little<br> about me</h2>
+    <h2 class="about-text__label" id="about-heading">Who am I &amp; what I do</h2>
     <div class="about-text__body">
       {%- for para in p.bio %}
       <p>{{ para }}</p>
