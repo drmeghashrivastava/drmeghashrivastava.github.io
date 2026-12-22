@@ -115,8 +115,7 @@
 .about-text__inner { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 2rem clamp(2rem, 5vw, 4.5rem); }
 .about-text__label { font: 600 clamp(2.4rem, 4.5vw, 3.75rem)/.9 var(--display); font-stretch: 70%; text-transform: uppercase; letter-spacing: -.01em; color: var(--navy); }
 .about-text__body { border-top: 2px solid var(--navy); padding-top: 1.5rem; }
-.about-text p { font-size: clamp(1.0625rem, 1.3vw, 1.1875rem); line-height: 1.7; color: #2E2C38; max-width: 68ch; }
-.about-text p:first-child { font: 400 clamp(1.3rem, 2vw, 1.6rem)/1.45 var(--serif); color: var(--ink); }
+.about-text p { font: 400 clamp(1.125rem, 1.4vw, 1.25rem)/1.7 "Newsreader", Georgia, serif; font-optical-sizing: auto; color: #24222E; max-width: 66ch; }
 .about-text p + p { margin-top: 1.1em; }
 @media (max-width: 52rem) { .about-text__inner { grid-template-columns: 1fr; } }
 
