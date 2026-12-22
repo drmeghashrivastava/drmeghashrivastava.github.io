@@ -1,6 +1,6 @@
 # drmeghashrivastava.github.io
 
-Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served by GitHub Pages at <https://drmeghashrivastava.github.io/>.
+Personal academic website of Dr. Megha Shrivastava, built with Jekyll and served by GitHub Pages at <https://drmeghashrivastava.com/>.
 
 ## Updating content (no design code needed)
 
@@ -44,4 +44,6 @@ The second config file shows dashed placeholder frames wherever information is s
 
 ## Publishing
 
-GitHub Pages builds from the `main` branch (Settings → Pages → Deploy from a branch → `main` / root). The repository must stay named `drmeghashrivastava.github.io` for the site to be served at <https://drmeghashrivastava.github.io/>.
+GitHub Pages builds from the `main` branch (Settings → Pages → Deploy from a branch → `main` / root). The repository must stay named `drmeghashrivastava.github.io`; renaming it takes the site offline.
+
+**Custom domain:** `drmeghashrivastava.com` is registered at Spaceship, whose DNS records point to GitHub Pages. The `CNAME` file holds the domain name and must not be deleted. The old address, <https://drmeghashrivastava.github.io/>, redirects to the new one.
