@@ -42,3 +42,6 @@ exclude:
   - _config_dev.yml
   - vendor
   - node_modules
+
+webmaster_verifications:
+  google: AWKejkxlOxRBGmhq-L6dvtIBwuQYqHN32mP5jvLv1Bs
