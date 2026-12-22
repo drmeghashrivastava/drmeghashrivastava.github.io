@@ -3,18 +3,21 @@
 @font-face { font-family: "Cormorant Garamond"; src: url("../fonts/cormorant-garamond-latin-wght-italic.woff2") format("woff2"); font-weight: 300 700; font-style: italic; font-display: swap; }
 @font-face { font-family: "Source Sans 3"; src: url("../fonts/source-sans-3-latin-wght-normal.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
 @font-face { font-family: "Source Sans 3"; src: url("../fonts/source-sans-3-latin-wght-italic.woff2") format("woff2"); font-weight: 200 900; font-style: italic; font-display: swap; }
+@font-face { font-family: "Archivo"; src: url("../fonts/archivo-latin-wdth-normal.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; font-display: swap; }
 @font-face { font-family: "Inter"; src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 
 :root {
   // Palette
-  --ivory: #FAF8F4;
-  --parchment: #F3F0E9;
-  --rule: #E2DCCF;          // hairlines on ivory and parchment
+  --ivory: #F6F2EC;        // paper
+  --parchment: #ECE5DA;
+  --stone: #D6CCC0;         // warm field behind the home name
+  --stone-2: #E4DCD1;
+  --rule: #DDD4C6;          // hairlines on ivory and parchment
   --dot: #CBC3B2;           // empty marks in the research map
-  --ink: #1E2128;
-  --slate: #5E6472;
-  --navy: #172B4D;
-  --navy-2: #24406E;        // hover state of navy
+  --ink: #17151F;
+  --slate: #5B5866;
+  --navy: #1D1675;          // deep ultramarine: headings, rules, primary
+  --navy-2: #2C22A6;        // hover state of navy
   --teal: #66817B;          // graphics and large text only
   --teal-ink: #4B655F;      // teal that passes AA as small text
   --gold: #B38B58;          // rules, marks, accents on navy
@@ -23,25 +26,26 @@
 
   // Project colour code: each research project owns one colour, used for
   // its thread in the research map, its row, its fellowships and its page.
-  --cobalt: #2D52D0;      // AI in the US and China
+  --cobalt: #3B2FD4;      // AI in the US and China
   --jade: #0F7C70;        // Chips and US-Taiwan relations
   --saffron: #E7A43A;     // AI compute and data centres
-  --berry: #B33A63;       // Huawei in Europe
+  --berry: #8E2439;         // oxblood       // Huawei in Europe
   // Lighter versions for use on navy
-  --cobalt-lt: #8FA6FF;
+  --cobalt-lt: #A9A2FF;
   --jade-lt: #4FC7B5;
   --saffron-lt: #F2BE62;
-  --berry-lt: #F08AAE;
+  --berry-lt: #F29AAB;
   // Tints for backgrounds
-  --cobalt-tint: #E8EDFC;
+  --cobalt-tint: #E7E5FB;
   --jade-tint: #E0F1EE;
   --saffron-tint: #FCF0DA;
-  --berry-tint: #F8E3EA;
+  --berry-tint: #F4E1E3;
 
   // Type
   --serif: "Cormorant Garamond", "EB Garamond", Garamond, "Times New Roman", serif;
   --sans: "Source Sans 3", "Source Sans Pro", "Helvetica Neue", Arial, sans-serif;
-  --ui: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --ui: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
 
   // Layout
   --pad: clamp(1.25rem, 4vw, 3.5rem);
