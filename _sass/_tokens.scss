@@ -9,39 +9,41 @@
 @font-face { font-family: "Inter"; src: url("../fonts/inter-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
 
 :root {
-  // Palette
-  --ivory: #F6F2EC;        // paper
-  --parchment: #ECE5DA;
-  --stone: #D6CCC0;         // warm field behind the home name
-  --stone-2: #E4DCD1;
-  --rule: #DDD4C6;          // hairlines on ivory and parchment
-  --dot: #CBC3B2;           // empty marks in the research map
-  --ink: #17151F;
-  --slate: #5B5866;
-  --navy: #2A4E4A;          // soft deep teal: headings, rules, primary
-  --navy-2: #3A6863;        // hover state of navy
-  --teal: #66817B;          // graphics and large text only
-  --teal-ink: #4B655F;      // teal that passes AA as small text
-  --gold: #B38B58;          // rules, marks, accents on navy
-  --gold-soft: #D8C29F;
+  // Palette: burgundy and champagne
+  --ivory: #F8F3EC;         // warm ivory: main background
+  --parchment: #F1E7D7;     // pale champagne: quiet bands
+  --stone: #EADDC8;         // champagne field behind the home name
+  --stone-2: #EFE5D6;
+  --rule: #E2D5C3;          // hairlines on ivory
+  --dot: #D3C4AE;
+  --ink: #2B2A2E;           // charcoal: names, headings, text
+  --head: #2B2A2E;          // charcoal for headings
+  --slate: #67616A;
+  --navy: #6B1E33;          // wine burgundy: primary accent, buttons, rules, active states
+  --navy-2: #842A43;        // hover state of burgundy
+  --rose: #C9939C;          // dusty rose: secondary accent, links and hover marks
+  --rose-tint: #F4E4E4;
+  --teal: #8C7A6B;
+  --teal-ink: #6E5F52;
+  --gold: #C4A266;          // champagne gold
+  --gold-soft: #E4D2A8;
   --white: #FFFFFF;
 
-  // Project colour code: each research project owns one colour, used for
-  // its thread in the research map, its row, its fellowships and its page.
-  --cobalt: #3B2FD4;      // AI in the US and China
-  --jade: #0F7C70;        // Chips and US-Taiwan relations
-  --saffron: #E7A43A;     // AI compute and data centres
-  --berry: #8E2439;         // oxblood       // Huawei in Europe
-  // Lighter versions for use on navy
-  --cobalt-lt: #A9A2FF;
-  --jade-lt: #4FC7B5;
-  --saffron-lt: #F2BE62;
-  --berry-lt: #F29AAB;
+  // Category colours, tuned to the palette
+  --cobalt: #6E3A5E;        // plum
+  --jade: #5E6A48;          // olive sage
+  --saffron: #C4A266;       // champagne gold
+  --berry: #A65468;         // deep dusty rose
+  // Lighter versions for use on burgundy
+  --cobalt-lt: #DDB6CF;
+  --jade-lt: #C6CFA8;
+  --saffron-lt: #E8D3A0;
+  --berry-lt: #EDBBC5;
   // Tints for backgrounds
-  --cobalt-tint: #E7E5FB;
-  --jade-tint: #E0F1EE;
-  --saffron-tint: #FCF0DA;
-  --berry-tint: #F4E1E3;
+  --cobalt-tint: #F2E6EC;
+  --jade-tint: #ECEEE1;
+  --saffron-tint: #F5ECD9;
+  --berry-tint: #F6E4E6;
 
   // Type
   --serif: "Cormorant Garamond", "EB Garamond", Garamond, "Times New Roman", serif;
