@@ -2,62 +2,81 @@
 title: About
 permalink: /about/
 color: navy
-lede: Education, academic appointments, awards and service.
-description: Education, academic appointments and awards of Dr. Megha Shrivastava.
+lede: My path so far in milestones, with education, positions and recognition in detail below.
+description: Academic journey, education, appointments and awards of Dr. Megha Shrivastava.
 ---
 {%- assign p = site.data.profile -%}
 {%- assign cv = site.data.cv -%}
-<section class="split">
-  <h2 class="split__title">Education</h2>
-  <ol class="split__body entries">
-    {%- for e in cv.education %}
-    <li class="entry"><p class="entry__when">{{ e.years }}</p><div><p class="entry__what">{{ e.degree }}</p><p class="entry__where">{{ e.place }}</p>{% if e.note %}<p class="entry__note">{{ e.note }}</p>{% endif %}</div></li>
+<section class="journey" aria-labelledby="journey-heading">
+  <ol class="journey__grid">
+    <li class="journey__cell journey__cell--head">
+      <h2 class="journey__title" id="journey-heading">Academic journey</h2>
+      <p class="journey__note">Milestones, in order. Details are in the tabs below.</p>
+    </li>
+    {%- for m in site.data.journey %}
+    <li class="journey__cell">
+      <p class="journey__year">{{ m.year }}</p>
+      {% include journey-glyph.html name=m.glyph %}
+      <p class="journey__text">{{ m.text }}</p>
+    </li>
     {%- endfor %}
   </ol>
 </section>
 
-<section class="split">
-  <h2 class="split__title">Academic appointments</h2>
-  <ol class="split__body entries">
-    {%- for a in cv.appointments %}
-    <li class="entry"><p class="entry__when">{{ a.years }}</p><div><p class="entry__what">{{ a.role }}</p><p class="entry__where">{{ a.place }}</p><p class="entry__note">{{ a.from }}</p></div></li>
-    {%- endfor %}
-  </ol>
-</section>
+<section class="dossier" aria-label="Details" data-tabs>
+  <div class="dossier__spines" role="tablist" aria-label="About sections" aria-orientation="vertical">
+    <a class="dossier__spine" role="tab" id="tab-education" href="#panel-education" aria-controls="panel-education" aria-selected="true"><span>Education</span></a>
+    <a class="dossier__spine" role="tab" id="tab-positions" href="#panel-positions" aria-controls="panel-positions" aria-selected="false"><span>Positions</span></a>
+    <a class="dossier__spine" role="tab" id="tab-recognition" href="#panel-recognition" aria-controls="panel-recognition" aria-selected="false"><span>Recognition</span></a>
+    <a class="dossier__spine" role="tab" id="tab-service" href="#panel-service" aria-controls="panel-service" aria-selected="false"><span>Service &amp; training</span></a>
+  </div>
 
-<section class="split">
-  <h2 class="split__title">Earlier research experience</h2>
-  <ol class="split__body entries">
-    {%- for i in cv.internships %}
-    <li class="entry"><p class="entry__when">{{ i.when }}</p><div><p class="entry__what">{{ i.role }}</p><p class="entry__where">{{ i.place }}</p><p class="entry__note">{{ i.detail }}</p></div></li>
-    {%- endfor %}
-  </ol>
-</section>
+  <div class="dossier__panels">
+    <section class="dossier__panel" role="tabpanel" id="panel-education" aria-labelledby="tab-education" tabindex="0">
+      <h2 class="dossier__title">Education</h2>
+      <ol class="d-rows">
+        {%- for e in cv.education %}
+        <li class="d-row"><p class="d-row__when">{{ e.years }}</p><div><p class="d-row__what">{{ e.degree }}</p><p class="d-row__where">{{ e.place }}</p>{% if e.note %}<p class="d-row__note">{{ e.note }}</p>{% endif %}</div></li>
+        {%- endfor %}
+      </ol>
+    </section>
 
-<section class="split">
-  <h2 class="split__title">Awards and honours</h2>
-  <ol class="split__body entries">
-    {%- for a in cv.awards %}
-    <li class="entry"><p class="entry__when">{{ a.year }}</p><div><p class="entry__what">{{ a.title }}</p><p class="entry__where">{{ a.by }}</p></div></li>
-    {%- endfor %}
-  </ol>
-</section>
+    <section class="dossier__panel" role="tabpanel" id="panel-positions" aria-labelledby="tab-positions" tabindex="0">
+      <h2 class="dossier__title">Academic appointments</h2>
+      <ol class="d-rows">
+        {%- for a in cv.appointments %}
+        <li class="d-row"><p class="d-row__when">{{ a.years }}</p><div><p class="d-row__what">{{ a.role }}</p><p class="d-row__where">{{ a.place }}</p><p class="d-row__note">{{ a.from }}</p></div></li>
+        {%- endfor %}
+      </ol>
+      <h3 class="dossier__sub">Earlier research experience</h3>
+      <ol class="d-rows">
+        {%- for i in cv.internships %}
+        <li class="d-row"><p class="d-row__when">{{ i.when }}</p><div><p class="d-row__what">{{ i.role }}</p><p class="d-row__where">{{ i.place }}</p><p class="d-row__note">{{ i.detail }}</p></div></li>
+        {%- endfor %}
+      </ol>
+      <p class="dossier__aside">Fellowships have their own page: <a href="{{ '/fellowships/' | relative_url }}">Fellowships</a>.</p>
+    </section>
 
-<section class="split">
-  <h2 class="split__title">Service and memberships</h2>
-  <ul class="split__body plain-list">
-    {%- for s in cv.service %}<li>{{ s }}</li>{% endfor %}
-  </ul>
-</section>
+    <section class="dossier__panel" role="tabpanel" id="panel-recognition" aria-labelledby="tab-recognition" tabindex="0">
+      <h2 class="dossier__title">Awards and honours</h2>
+      <ol class="d-rows">
+        {%- for a in cv.awards %}
+        <li class="d-row"><p class="d-row__when">{{ a.year }}</p><div><p class="d-row__what">{{ a.title }}</p><p class="d-row__where">{{ a.by }}</p></div></li>
+        {%- endfor %}
+      </ol>
+    </section>
 
-<section class="split">
-  <h2 class="split__title">Research training</h2>
-  <ul class="split__body plain-list">
-    {%- for s in cv.training %}<li>{{ s }}</li>{% endfor %}
-  </ul>
-</section>
-
-<section class="split">
-  <h2 class="split__title">Languages</h2>
-  <p class="split__body">{{ p.languages }}</p>
+    <section class="dossier__panel" role="tabpanel" id="panel-service" aria-labelledby="tab-service" tabindex="0">
+      <h2 class="dossier__title">Service and memberships</h2>
+      <ul class="d-list">
+        {%- for s in cv.service %}<li>{{ s }}</li>{% endfor %}
+      </ul>
+      <h3 class="dossier__sub">Research training</h3>
+      <ul class="d-list">
+        {%- for s in cv.training %}<li>{{ s }}</li>{% endfor %}
+      </ul>
+      <h3 class="dossier__sub">Languages</h3>
+      <p class="d-plain">{{ p.languages }}</p>
+    </section>
+  </div>
 </section>

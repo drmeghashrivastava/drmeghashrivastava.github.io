@@ -1,0 +1,23 @@
+# Milestones for the "Academic journey" grid on the About page, oldest first.
+# glyph picks the line drawing in _includes/journey-glyph.html
+- year: "2015"
+  glyph: cap
+  text: "Bachelor's in Political Science, University of Delhi, with the S.L. Memorial Award."
+- year: "2019"
+  glyph: book
+  text: "Master's in Politics, specialising in International Relations, Jawaharlal Nehru University."
+- year: "2020"
+  glyph: burst
+  text: "First research on China's AI at the Institute of Chinese Studies; cleared UGC NET in the 99.7 percentile."
+- year: "2021"
+  glyph: orbit
+  text: "Began a PhD on China's ICT industry at Manipal Academy of Higher Education, with a Dr TMA Pai Fellowship."
+- year: "2024"
+  glyph: network
+  text: "US–India AI Fellow at ORF America and NASC Fellow at the Takshashila Institution; Best Paper Award."
+- year: "2025"
+  glyph: chip
+  text: "PhD completed. MoFA Taiwan Fellow in Taipei and Affiliate Research Fellow at NYCU, Hsinchu."
+- year: "2026"
+  glyph: compass
+  text: "FDDI Fellow at Fudan University, Shanghai; Assistant Professor at RV University, Bengaluru."
