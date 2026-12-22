@@ -1,0 +1,103 @@
+// -- Phones and tablets --------------------------------------------------------
+// Loaded last. Every rule sits inside a max-width query, so nothing here can
+// reach the desktop layout (wider than 52rem / 832px).
+//   up to 52rem  tablets and phones: hamburger menu, touch-sized controls
+//   40-52rem     tablets: the home page keeps its side-by-side hero
+//   up to 40rem  phones
+//   up to 24rem  small phones (320-384px)
+
+@media (max-width: 52rem) {
+  // Header. No backdrop filter here: it would trap the full-screen menu inside
+  // the header while the menu fades out.
+  .site-header { background: rgba(248, 243, 236, .98); -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .wordmark { min-height: 2.75rem; }
+
+  // Hamburger: three lines that turn into a cross
+  .nav-toggle { display: grid; place-items: center; flex: none; width: 2.75rem; height: 2.75rem; padding: 0; -webkit-tap-highlight-color: transparent; }
+  .nav-toggle__bars, .nav-toggle__bars::before, .nav-toggle__bars::after { display: block; width: 1.15rem; height: 2px; border-radius: 2px; background: currentColor; }
+  .nav-toggle__bars { position: relative; transition: background-color .2s; }
+  .nav-toggle__bars::before, .nav-toggle__bars::after { content: ""; position: absolute; left: 0; transition: transform .25s var(--ease); }
+  .nav-toggle__bars::before { transform: translateY(-6px); }
+  .nav-toggle__bars::after { transform: translateY(6px); }
+  .is-nav-open .nav-toggle__bars { background: transparent; }
+  .is-nav-open .nav-toggle__bars::before { background: var(--ivory); transform: rotate(45deg); }
+  .is-nav-open .nav-toggle__bars::after { background: var(--ivory); transform: rotate(-45deg); }
+  .is-nav-open .nav-toggle:focus-visible, .is-nav-open .site-nav :focus-visible, .is-nav-open .wordmark:focus-visible { outline-color: var(--saffron); }
+
+  // Menu panel: scrolls when the phone is held sideways
+  .site-nav { overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; }
+  .site-nav__cv { display: inline-flex; min-height: 2.75rem; padding: 0 1.15rem; }
+
+  // Touch targets of at least 44px
+  .hero__link, .button { min-height: 2.75rem; align-items: center; }
+  .filter-bar__btn, .pubs__filter { min-height: 2.75rem; }
+  .showcase__more, .writing__more, .engagements-recent .text-link { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .showcase__more { align-self: flex-start; padding-top: 0; }
+  .profile-links--footer { gap: 0 1.5rem; }
+  .profile-links--footer a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .writing__title { padding: .6rem 0; margin-top: 0; }
+
+  // 16px stops iPhones zooming in when the search box is tapped
+  .pubs__search input { font-size: 1rem; min-height: 2.5rem; }
+
+  // Smallest labels
+  .showcase__status, .timeline__type, .etl__list .timeline__type, .pcard__type, .pcard__status, .fx-tile__now, .fx-route__year, .hero__meta, .button__meta { font-size: .8125rem; }
+
+  // Page-not-found text lines up with the page title
+  .page { padding: 1.5rem var(--pad) 0; }
+
+  .timeline__title, .pcard__title, .fx-tile__role, .showcase__pub, .d-row__what { overflow-wrap: break-word; }
+}
+
+// Phone held sideways: the menu fits in two columns
+@media (max-width: 52rem) and (max-height: 30rem) and (orientation: landscape) {
+  .site-nav { padding-top: calc(var(--header-h) + .25rem); padding-bottom: 1rem; }
+  .site-nav ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
+  .site-nav ul a { padding: .7rem 0; font-size: 1.5rem; }
+  .site-nav__cv { margin-top: 1rem; flex: none; }
+}
+
+// Tablets: portrait beside the name, as on desktop
+@media (min-width: 40.01rem) and (max-width: 52rem) {
+  .hero { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); min-height: 30rem; }
+  .hero__portrait { order: 0; aspect-ratio: auto; }
+  .hero__line { font-size: 8.2vw; }
+  .hero__card { width: calc(100% - var(--pad)); }
+}
+
+@media (max-width: 40rem) {
+  // The card under the name reaches both edges of the screen
+  .hero__card { width: calc(100% + var(--pad)); padding-right: var(--pad); }
+
+  // All filters visible, wrapping as on desktop
+  .pubs__filters { flex-wrap: wrap; overflow-x: visible; padding-bottom: 0; }
+  .pcards--big .pcard { padding: 1.35rem 1.35rem 1.2rem; }
+
+  .timeline:not(.etl__list) .timeline__item { align-items: center; }
+  .timeline:not(.etl__list) .timeline__type { align-self: center; margin-top: 0; }
+
+  // City markers stay inside the page margin
+  .fx-route { padding-left: .4rem; }
+}
+
+@media (max-width: 44rem) {
+  .dossier { grid-template-columns: minmax(0, 1fr); }
+  .dossier__spines { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dossier__spine { min-width: 0; min-height: 2.75rem; padding: .7rem .8rem; }
+  .dossier__spine span { white-space: normal; line-height: 1.2; font-size: .8125rem; }
+  .dossier__spine::after { flex: none; }
+}
+
+@media (max-width: 24rem) {
+  .dossier__spine { padding: .6rem .65rem; }
+  .dossier__spine span { letter-spacing: .03em; }
+  .dossier__panel { padding: 1.4rem 1.15rem; }
+
+  // Email addresses on one line
+  .connect__emails, .connect__emails li { width: 100%; }
+  .connect__pill { width: 100%; padding: .95rem .9rem; gap: .55rem; font-size: clamp(.8125rem, 4.2vw, 1rem); }
+}
+
+@media (prefers-reduced-motion: reduce) and (max-width: 52rem) {
+  .site-nav, .nav-toggle__bars::before, .nav-toggle__bars::after { transition: none; }
+}

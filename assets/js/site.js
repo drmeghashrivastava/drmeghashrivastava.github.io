@@ -10,8 +10,14 @@
     var setOpen = function (open) {
       root.classList.toggle('is-nav-open', open);
       toggle.setAttribute('aria-expanded', String(open));
-      label.textContent = open ? 'Close' : 'Menu';
+      label.textContent = open ? 'Close menu' : 'Menu';
+      // While the menu is open, the page behind it cannot be focused or tapped.
+      document.querySelectorAll('main, .site-footer').forEach(function (el) { el.inert = open; });
     };
+    // Close the menu if the screen becomes wide enough for the desktop navigation.
+    var wide = window.matchMedia('(min-width: 52.01rem)');
+    var onWide = function (e) { if (e.matches) setOpen(false); };
+    if (wide.addEventListener) wide.addEventListener('change', onWide); else wide.addListener(onWide);
     toggle.addEventListener('click', function () { setOpen(!root.classList.contains('is-nav-open')); });
     nav.addEventListener('click', function (e) { if (e.target.closest('a')) setOpen(false); });
     document.addEventListener('keydown', function (e) {
