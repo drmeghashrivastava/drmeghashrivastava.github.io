@@ -1,6 +1,6 @@
 # Career data for the About and Teaching pages. Source: CV supplied Dec 2026.
 education:
-  - { years: "2021–2025", degree: "PhD in Geopolitics and International Relations", place: "Manipal Academy of Higher Education (Institution of Eminence), Manipal, Karnataka", note: "Thesis on the political economy of China's ICT industry. Supervised by Dr Amrita Jash and Dr Anand V." }
+  - { years: "2021–2025", degree: "PhD in Geopolitics and International Relations", place: "Manipal Academy of Higher Education (Institution of Eminence), Manipal, Karnataka", note: "Thesis: “China's State-led Information and Communication Technology Development and its Internationalisation: A Case Study of Huawei”. Supervised by Dr Amrita Jash and Dr Anand V." }
   - { years: "2017–2019", degree: "Master's in Politics, specialisation in International Relations", place: "Jawaharlal Nehru University, New Delhi" }
   - { years: "2015–2017", degree: "Master of Arts in Political Science", place: "Indira Gandhi National Open University" }
   - { years: "2012–2015", degree: "Bachelor's in Political Science", place: "University of Delhi" }
@@ -20,7 +20,7 @@ fellowships:
     country: "China"
     color: cobalt
     stop: 5
-    project: "Domestic AI Development Models of the United States and China and Their Implications for Global AI Governance: A Comparative Political Economy Analysis"
+    project: "Domestic AI Development Models of the United States and China and Their Implications for Global AI Governance: A Global South Perspective"
   - years: "2025–present"
     when: "June 2025 – present"
     role: "Affiliate Research Fellow"
