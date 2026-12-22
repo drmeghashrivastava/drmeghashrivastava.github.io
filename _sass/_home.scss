@@ -68,7 +68,7 @@
 .timeline { border-top: 2px solid var(--navy); }
 .timeline__item { display: grid; grid-template-columns: 11rem 8.5rem minmax(0, 1fr); gap: .25rem 1.5rem; padding: 1.25rem 0; border-bottom: 1px solid var(--rule); }
 .timeline__date { font: 500 .875rem/1.8 var(--ui); color: var(--slate); font-variant-numeric: tabular-nums; }
-.timeline__type { white-space: nowrap; font: 600 .75rem/1; align-self: start; margin-top: .3rem; padding: .35rem .5rem; border-radius: 2px; width: fit-content; font-family: var(--ui); }
+.timeline__type { white-space: nowrap; font: 600 .75rem/1 var(--display); align-self: start; margin-top: .3rem; padding: .35rem .5rem; border-radius: 2px; width: fit-content; font-family: var(--ui); }
 .timeline__item--lecture .timeline__type, .timeline__item--seminar .timeline__type { background: var(--cobalt-tint); color: #1F3A99; }
 .timeline__item--conference .timeline__type, .timeline__item--workshop .timeline__type { background: var(--jade-tint); color: #0B5C53; }
 .timeline__item--panel .timeline__type { background: var(--berry-tint); color: #8A2A4A; }

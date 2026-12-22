@@ -6,18 +6,23 @@ lede: Lectures, conference papers, panels, policy work and media.
 description: Talks, conference presentations and policy engagements of Dr. Megha Shrivastava.
 ---
 {%- assign items = site.data.engagements | sort: "date" | reverse -%}
-<section class="split split--wide" data-filter-root>
-  <h2 class="split__title">Talks, conferences and appearances</h2>
-  <div class="split__body">
+<section class="etl" data-filter-root aria-label="Talks, conferences and appearances">
+  <div class="etl__bar">
     <div class="filter-bar" role="group" aria-label="Show engagements by type">
       <button type="button" class="filter-bar__btn" aria-pressed="true" data-filter="all">All <span>{{ items.size }}</span></button>
       {%- for t in site.data.engagement_types %}
       {%- assign n = items | where: "type", t.id -%}
-      {%- if n.size > 0 %}<button type="button" class="filter-bar__btn" aria-pressed="false" data-filter="{{ t.id }}">{{ t.label }} <span>{{ n.size }}</span></button>{% endif %}
+      {%- if n.size > 0 %}<button type="button" class="filter-bar__btn etl-k--{{ t.id }}" aria-pressed="false" data-filter="{{ t.id }}">{{ t.label }} <span>{{ n.size }}</span></button>{% endif %}
       {%- endfor %}
     </div>
-    <ol class="timeline">
-      {%- for e in items %}{% include engagement.html e=e %}{% endfor %}
+  </div>
+  {%- assign years = items | group_by_exp: "e", "e.date | slice: 0, 4" %}
+  {%- for y in years %}
+  <div class="etl__year" data-group="year">
+    <h2 class="etl__label">{% if y.name != "" %}{{ y.name }}{% else %}Undated{% endif %}</h2>
+    <ol class="timeline etl__list">
+      {%- for e in y.items %}{% include engagement.html e=e %}{% endfor %}
     </ol>
   </div>
+  {%- endfor %}
 </section>

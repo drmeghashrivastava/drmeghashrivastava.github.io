@@ -1,0 +1,16 @@
+{%- assign pub = include.pub -%}{%- assign t = include.t -%}
+{%- assign href = "" -%}
+{%- if pub.url and pub.url != "" %}{% assign href = pub.url %}{% elsif pub.doi and pub.doi != "" %}{% assign href = "https://doi.org/" | append: pub.doi %}{% endif -%}
+<li class="pcard c-{{ t.color }}{% if include.big %} pcard--big{% endif %}" data-type="{{ pub.type }}" data-search="{{ pub.title | downcase | escape }} {{ pub.venue | downcase | escape }} {{ pub.year }}">
+  <div class="pcard__top">
+    <span class="pcard__type">{{ t.one }}</span>
+    {%- if pub.year %}<span class="pcard__year">{{ pub.year }}</span>{% endif %}
+  </div>
+  <h3 class="pcard__title">{% if href != "" %}<a href="{{ href }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}</h3>
+  <p class="pcard__venue">{% if pub.type == "chapter" %}In {% endif %}{{ pub.venue }}{% if pub.details %}<span class="pcard__details">, {{ pub.details }}</span>{% endif %}</p>
+  {%- if pub.authors and pub.authors != "Shrivastava, M." %}<p class="pcard__by">{{ pub.authors }}</p>{% endif %}
+  <div class="pcard__foot">
+    {%- if pub.status %}<span class="pcard__status">{{ pub.status }}</span>{% endif %}
+    {%- if pub.doi and pub.doi != "" %}<span class="pcard__go">DOI {{ pub.doi }}</span>{% elsif href != "" %}<span class="pcard__go">Read</span>{% endif %}
+  </div>
+</li>

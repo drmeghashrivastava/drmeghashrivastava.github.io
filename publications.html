@@ -2,44 +2,42 @@
 title: Publications
 permalink: /publications/
 color: cobalt
-lede: Journal articles, book chapters, reviews, reports and commentary.
+lede: Journal articles, book chapters, reviews, reports and commentary, newest first.
 description: Publications of Dr. Megha Shrivastava on China's technology industries, semiconductors, export controls and AI governance.
 ---
 {%- assign pubs = site.data.publications -%}
-<div class="pubs" data-filter-root>
-  <div class="filter-bar" role="group" aria-label="Show publications by type">
-    <button type="button" class="filter-bar__btn" aria-pressed="true" data-filter="all">All <span>{{ pubs.size }}</span></button>
-    {%- for t in site.data.pub_types %}
-    {%- assign n = pubs | where: "type", t.id -%}
-    {%- if n.size > 0 %}
-    <button type="button" class="filter-bar__btn" aria-pressed="false" data-filter="{{ t.id }}">{{ t.label }} <span>{{ n.size }}</span></button>
-    {%- endif %}
-    {%- endfor %}
+<div class="pubs" data-pub-root>
+  <div class="pubs__bar">
+    <div class="pubs__filters" role="group" aria-label="Show publications by type">
+      <button type="button" class="pubs__filter" aria-pressed="true" data-type-filter="all">All <span>{{ pubs.size }}</span></button>
+      {%- for t in site.data.pub_types %}
+      {%- assign n = pubs | where: "type", t.id -%}
+      {%- if n.size > 0 %}
+      <button type="button" class="pubs__filter c-{{ t.color }}" aria-pressed="false" data-type-filter="{{ t.id }}">{{ t.label | split: " and " | first }} <span>{{ n.size }}</span></button>
+      {%- endif %}
+      {%- endfor %}
+    </div>
+    <label class="pubs__search">
+      <span class="visually-hidden">Search publications</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input type="search" placeholder="Search titles and outlets" autocomplete="off" data-pub-search>
+    </label>
   </div>
+  <p class="pubs__status" role="status" aria-live="polite" data-pub-status></p>
 
   {%- for t in site.data.pub_types %}
   {%- assign group = pubs | where: "type", t.id -%}
   {%- if group.size > 0 %}
-  <section class="split pubs__group" id="{{ t.id }}" data-group="{{ t.id }}">
-    <h2 class="split__title">{{ t.label }}</h2>
-    <div class="split__body">
-      {%- if t.id == "commentary" %}
-      <ol class="commentary">
-        {%- for c in group %}
-        <li class="commentary__item">
-          <span class="commentary__year">{% if c.year %}{{ c.year }}{% endif %}</span>
-          <a class="commentary__title" href="{{ c.url }}">{{ c.title }}</a>
-          <span class="commentary__venue">{{ c.venue }}{% if c.authors %} (with Poornima B.){% endif %}</span>
-        </li>
-        {%- endfor %}
-      </ol>
-      {%- else %}
-      <ol class="citations">
-        {%- for pub in group %}{% include citation.html pub=pub %}{% endfor %}
-      </ol>
-      {%- endif %}
-    </div>
+  <section class="pubs__group" id="{{ t.id }}" data-group="{{ t.id }}" aria-labelledby="h-{{ t.id }}">
+    <header class="pubs__head">
+      <h2 class="pubs__title" id="h-{{ t.id }}">{{ t.label }}</h2>
+      <span class="pubs__count">{{ group.size }}</span>
+    </header>
+    <ol class="pcards{% if t.id == 'journal' %} pcards--big{% endif %}">
+      {%- for pub in group %}{% include pub-card.html pub=pub t=t big=false %}{% endfor %}
+    </ol>
   </section>
   {%- endif %}
   {%- endfor %}
+  <p class="pubs__empty" hidden data-pub-empty>No publications match that search. Try another word, or choose All.</p>
 </div>

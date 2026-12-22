@@ -40,8 +40,9 @@
       btn.addEventListener('click', function () {
         var f = btn.getAttribute('data-filter');
         buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
-        groups.forEach(function (g) { g.hidden = f !== 'all' && g.getAttribute('data-group') !== f; });
+        groups.forEach(function (g) { if (g.getAttribute('data-group') !== 'year') g.hidden = f !== 'all' && g.getAttribute('data-group') !== f; });
         items.forEach(function (i) { i.hidden = f !== 'all' && i.getAttribute('data-type') !== f; });
+        root.querySelectorAll('.etl__year').forEach(function (y) { y.hidden = !y.querySelector('.timeline__item:not([hidden])'); });
       });
     });
   });
@@ -75,4 +76,44 @@
     var start = tabs.findIndex(function (t) { return location.hash === t.getAttribute('href'); });
     select(start < 0 ? 0 : start, false);
   });
+})();
+
+// Publications: type filter and search. Without this script everything is shown.
+(function () {
+  var root = document.querySelector('[data-pub-root]');
+  if (!root) return;
+  var buttons = root.querySelectorAll('[data-type-filter]');
+  var input = root.querySelector('[data-pub-search]');
+  var groups = root.querySelectorAll('[data-group]');
+  var status = root.querySelector('[data-pub-status]');
+  var empty = root.querySelector('[data-pub-empty]');
+  var type = 'all';
+  var apply = function () {
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    groups.forEach(function (g) {
+      var visible = 0;
+      g.querySelectorAll('[data-type]').forEach(function (c) {
+        var ok = (type === 'all' || c.getAttribute('data-type') === type) && (!q || c.getAttribute('data-search').indexOf(q) > -1);
+        c.hidden = !ok;
+        if (ok) visible++;
+      });
+      g.hidden = visible === 0;
+      shown += visible;
+    });
+    empty.hidden = shown > 0;
+    status.textContent = (q || type !== 'all') ? 'Showing ' + shown + (shown === 1 ? ' publication' : ' publications') : '';
+  };
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      type = b.getAttribute('data-type-filter');
+      buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      apply();
+    });
+  });
+  input.addEventListener('input', apply);
+  if (location.hash) {
+    var t = location.hash.slice(1);
+    root.querySelectorAll('[data-type-filter="' + t + '"]').forEach(function (b) { b.click(); });
+  }
 })();

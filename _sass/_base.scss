@@ -12,14 +12,14 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 img { display: block; max-width: 100%; height: auto; }
-h1, h2, h3, h4 { font-variant-numeric: lining-nums; margin: 0; font-family: var(--serif); font-weight: 500; line-height: 1.1; color: var(--navy); }
+h1, h2, h3, h4 { font-variant-numeric: lining-nums; margin: 0; font-family: var(--display); font-weight: 600; line-height: 1.1; letter-spacing: -.01em; color: var(--navy); }
 p, ul, ol, figure { margin: 0; }
 ul, ol { padding: 0; list-style: none; }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
 a:hover { color: var(--navy-2); }
 :focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
 main:focus { outline: none; }
-::selection { background: var(--gold-soft); color: var(--ink); }
+::selection { background: var(--cobalt-tint); color: var(--ink); }
 
 .visually-hidden {
   position: absolute !important; width: 1px; height: 1px; overflow: hidden;
@@ -41,7 +41,7 @@ main:focus { outline: none; }
 .button {
   display: inline-flex; align-items: baseline; gap: .6rem;
   background: var(--navy); color: var(--ivory); text-decoration: none;
-  font: 500 .9375rem/1 var(--ui); padding: 1rem 1.4rem; border-radius: 1px;
+  font: 600 .9375rem/1 var(--ui); padding: 1rem 1.5rem; border-radius: 999px;
   transition: background-color .2s;
 }
 .button:hover { background: var(--navy-2); color: var(--ivory); }
@@ -49,7 +49,7 @@ main:focus { outline: none; }
 .button--saffron:hover { background: var(--saffron-lt); color: var(--ink); }
 .button--saffron .button__meta { color: rgba(30, 33, 40, .7); }
 .button--berry { background: var(--berry); color: var(--white); font-weight: 600; padding: 1rem 1.5rem; }
-.button--berry:hover { background: #9A2F53; color: var(--white); }
+.button--berry:hover { background: #A62D45; color: var(--white); }
 .button--outline { background: transparent; color: var(--ink); border: 1px solid var(--ink); padding: calc(1rem - 1px) 1.5rem; }
 .button--outline:hover { background: var(--ink); color: var(--ivory); }
 .text-link--ink { color: var(--ink); text-decoration-color: var(--ink); }

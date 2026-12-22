@@ -1,5 +1,5 @@
-- { id: journal, label: "Journal articles" }
-- { id: chapter, label: "Book chapters" }
-- { id: review, label: "Book reviews" }
-- { id: report, label: "Reports and long-form articles" }
-- { id: commentary, label: "Commentary and opinion" }
+- { id: journal, label: "Journal articles", one: "Journal article", color: cobalt }
+- { id: chapter, label: "Book chapters", one: "Book chapter", color: jade }
+- { id: review, label: "Book reviews", one: "Book review", color: saffron }
+- { id: report, label: "Reports and long-form articles", one: "Report", color: berry }
+- { id: commentary, label: "Commentary and opinion", one: "Commentary", color: navy }

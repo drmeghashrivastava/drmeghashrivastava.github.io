@@ -17,6 +17,9 @@
         <li><a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
         {%- endfor %}
       </ul>
+      {%- if site.data.profile.cv %}
+      <a class="site-nav__cv" href="{{ site.data.profile.cv | relative_url }}" download>CV <small>PDF</small></a>
+      {%- endif %}
     </nav>
   </div>
 </header>
