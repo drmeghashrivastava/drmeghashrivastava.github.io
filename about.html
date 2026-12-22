@@ -2,26 +2,11 @@
 title: About
 permalink: /about/
 color: navy
-lede: My path so far in milestones, with education, positions and recognition in detail below.
-description: Academic journey, education, appointments and awards of Dr. Megha Shrivastava.
+lede: Education, positions, recognition and service. Choose a tab to read more.
+description: Education, academic appointments and awards of Dr. Megha Shrivastava.
 ---
 {%- assign p = site.data.profile -%}
 {%- assign cv = site.data.cv -%}
-<section class="journey" aria-labelledby="journey-heading">
-  <ol class="journey__grid">
-    <li class="journey__cell journey__cell--head">
-      <h2 class="journey__title" id="journey-heading">Academic journey</h2>
-      <p class="journey__note">Milestones, in order. Details are in the tabs below.</p>
-    </li>
-    {%- for m in site.data.journey %}
-    <li class="journey__cell">
-      <p class="journey__year">{{ m.year }}</p>
-      {% include journey-glyph.html name=m.glyph %}
-      <p class="journey__text">{{ m.text }}</p>
-    </li>
-    {%- endfor %}
-  </ol>
-</section>
 
 <section class="dossier" aria-label="Details" data-tabs>
   <div class="dossier__spines" role="tablist" aria-label="About sections" aria-orientation="vertical">
